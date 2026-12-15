@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Features | Maxbyte</title>
+    <title data-i18n-title="title.features">Fitur | Maxbyte</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,21 +32,26 @@
     </a>
 
     <nav class="nav-links">
-        <a href="index.html#home">Home</a>
-        <a href="detail_about.html">About Us</a>
-        <a href="detail_features.html" class="active" aria-current="page">Features</a>
-        <a href="detail_pricing.html">Pricing</a>
-        <a href="index.html#faq">FAQ</a>
-        <a href="contact.html">Contact Us</a>
+        <a href="index.html#home" data-i18n="nav.home">Beranda</a>
+        <a href="detail_about.html" data-i18n="nav.about">Tentang Kami</a>
+        <a href="detail_features.html" class="active" aria-current="page" data-i18n="nav.features">Fitur</a>
+        <a href="detail_pricing.html" data-i18n="nav.pricing">Paket</a>
+        <a href="index.html#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="contact.html" data-i18n="nav.contact">Hubungi Kami</a>
     </nav>
 
     <div class="nav-actions">
-        <a href="login.html" class="login">Log in</a>
-        <a href="getstarted.html" class="nav-cta">Get Started →</a>
+        <div class="lang-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria="nav.langAria">
+            <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="login.html" class="login" data-i18n="nav.login">Masuk</a>
+        <a href="getstarted.html" class="nav-cta" data-i18n="nav.cta">Mulai →</a>
     </div>
 
     <button class="menu-toggle" id="menuToggle"
-            aria-label="Open navigation"
+            aria-label="Buka navigasi"
+            data-i18n-aria="nav.menuAria"
             aria-expanded="false">
 
         <svg viewBox="0 0 24 24" fill="none"
@@ -58,13 +63,21 @@
     </button>
 
     <nav class="mobile-nav" id="mobileNav">
-        <a href="index.html#home">Home</a>
-        <a href="detail_about.html">About Us</a>
-        <a href="detail_features.html" class="active" aria-current="page">Features</a>
-        <a href="index.html#pricing">Pricing</a>
-        <a href="index.html#faq">FAQ</a>
-        <a href="login.html">Log In</a>
-        <a href="index.html#pricing" class="mobile-cta">Get Started →</a>
+        <a href="index.html#home" data-i18n="nav.home">Beranda</a>
+        <a href="detail_about.html" data-i18n="nav.about">Tentang Kami</a>
+        <a href="detail_features.html" class="active" aria-current="page" data-i18n="nav.features">Fitur</a>
+        <a href="index.html#pricing" data-i18n="nav.pricing">Paket</a>
+        <a href="index.html#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="contact.html" data-i18n="nav.contact">Hubungi Kami</a>
+        <div class="mobile-lang-row">
+            <span data-i18n="nav.langLabel">Bahasa</span>
+            <div class="lang-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria="nav.langAria">
+                <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+                <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+            </div>
+        </div>
+        <a href="login.html" data-i18n="nav.login">Masuk</a>
+        <a href="index.html#pricing" class="mobile-cta" data-i18n="nav.cta">Mulai →</a>
     </nav>
 
 </header>
@@ -78,38 +91,38 @@
 
     <div class="features-hero-inner">
 
-        <p class="section-label">Built for Creative Work</p>
+        <p class="section-label" data-i18n="df.heroLabel">Dibuat untuk Pekerjaan Kreatif</p>
 
-        <h1>
-            Save, Send, and Manage<br>
-            <span>Your Creative Files.</span>
+        <h1 data-i18n-html="df.heroTitle">
+            Simpan, Kirim, dan Kelola<br>
+            <span>File Kreatif Kamu.</span>
         </h1>
 
-        <p class="section-description">
-            Everything you need for your designs, images, videos, and
-            project files, in one place. Here is a closer look at
-            what Maxbyte can do.
+        <p class="section-description" data-i18n="df.heroDesc">
+            Semua yang kamu butuhkan untuk desain, gambar, video, dan
+            file proyek, ada di satu tempat. Berikut adalah rincian lengkap
+            hal-hal yang dapat dilakukan Maxbyte.
         </p>
 
         <div class="features-hero-buttons">
-            <a href="getstarted.html" class="btn">Get Started Free →</a>
-            <a href="#storage" class="btn btn-outline">Explore Features</a>
+            <a href="getstarted.html" class="btn" data-i18n="home.heroBtnStart">Mulai Gratis →</a>
+            <a href="#storage" class="btn btn-outline" data-i18n="home.heroBtnFeat">Jelajahi Fitur</a>
         </div>
 
         <div class="feature-chips">
-            <a href="#storage" class="feature-chip">Storage</a>
-            <a href="#send" class="feature-chip">Send Files</a>
-            <a href="#tools" class="feature-chip">File Tools</a>
-            <a href="#ai" class="feature-chip">AI Organizer</a>
-            <a href="#search" class="feature-chip">Smart Search</a>
-            <a href="#safe" class="feature-chip">Safe Downloads</a>
-            <a href="#tasks" class="feature-chip">Task Progress</a>
-            <a href="#history" class="feature-chip">File History</a>
-            <a href="#archive" class="feature-chip">Archive</a>
-            <a href="#recycle" class="feature-chip">Recycle Bin</a>
-            <a href="#share" class="feature-chip">Share Workspace</a>
-            <a href="#background" class="feature-chip">Custom Background</a>
-            <a href="#plans" class="feature-chip">Plans</a>
+            <a href="#storage" class="feature-chip" data-i18n="df.chip.storage">Penyimpanan</a>
+            <a href="#send" class="feature-chip" data-i18n="df.chip.send">Kirim File</a>
+            <a href="#tools" class="feature-chip" data-i18n="df.chip.tools">Alat Pengolah File</a>
+            <a href="#ai" class="feature-chip" data-i18n="df.chip.ai">Pengatur AI</a>
+            <a href="#search" class="feature-chip" data-i18n="df.chip.search">Pencarian Cerdas</a>
+            <a href="#safe" class="feature-chip" data-i18n="df.chip.safe">Unduhan Aman</a>
+            <a href="#tasks" class="feature-chip" data-i18n="df.chip.tasks">Progres Tugas</a>
+            <a href="#history" class="feature-chip" data-i18n="df.chip.history">Riwayat File</a>
+            <a href="#archive" class="feature-chip" data-i18n="df.chip.archive">Arsip</a>
+            <a href="#recycle" class="feature-chip" data-i18n="df.chip.recycle">Tempat Sampah</a>
+            <a href="#share" class="feature-chip" data-i18n="df.chip.share">Bagikan Ruang Kerja</a>
+            <a href="#background" class="feature-chip" data-i18n="df.chip.bg">Latar Belakang Kustom</a>
+            <a href="#plans" class="feature-chip" data-i18n="df.chip.plans">Paket</a>
         </div>
 
     </div>
@@ -133,16 +146,16 @@
                 </svg>
             </div>
 
-            <h2 class="section-title">Flexible Cloud Storage</h2>
+            <h2 class="section-title" data-i18n="feat.storage.title">Penyimpanan Cloud Fleksibel</h2>
 
-            <p class="feature-detail-description">
-                Keep all your creative files in one place. Start free with 1 TB, and upgrade when you need more space.
+            <p class="feature-detail-description" data-i18n="df.storage.desc">
+                Simpan semua file kreatif kamu di satu tempat. Mulai gratis dengan 1,5 TB, dan tingkatkan kapan saja saat kamu membutuhkan ruang lebih besar.
             </p>
 
             <ul class="detail-list">
-                    <li><span class="check">✓</span> 1 TB of free storage on the Basic plan</li>
-                    <li><span class="check">✓</span> Upgrade to 2 TB with Pro or 4 TB with Family</li>
-                    <li><span class="check">✓</span> Designs, images, videos, audio, and project documents, all in one space</li>
+                    <li data-i18n-html="df.storage.l1"><span class="check">✓</span> Penyimpanan gratis 1,5 TB pada paket Basic</li>
+                    <li data-i18n-html="df.storage.l2"><span class="check">✓</span> Tingkatkan ke 7 TB dengan Pro atau mulai Custom dengan 10 TB</li>
+                    <li data-i18n-html="df.storage.l3"><span class="check">✓</span> Desain, gambar, video, audio, dan dokumen proyek, semuanya dalam satu ruang</li>
             </ul>
 
         </div>
@@ -156,28 +169,28 @@
                         <path d="M7 18a5 5 0 0 1-.4-10A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9H7z"/><path d="M12 11v8m-3-3 3 3 3-3"/>
                     </svg>
                 </div>
-                <span class="panel-title">Storage per plan</span>
+                <span class="panel-title" data-i18n="df.storage.panel">Penyimpanan per paket</span>
             </div>
 
             <div class="panel-rows">
                     <div class="panel-row">
                         <div class="panel-row-top">
                             <span class="panel-plan">Basic</span>
-                            <span class="panel-value">1 TB</span>
+                            <span class="panel-value" data-i18n="df.storage.bVal">1,5 TB</span>
                         </div>
                         <div class="panel-bar"><span style="width:25%"></span></div>
                     </div>
 <div class="panel-row">
                         <div class="panel-row-top">
                             <span class="panel-plan">Pro</span>
-                            <span class="panel-value">2 TB</span>
+                            <span class="panel-value">7 TB</span>
                         </div>
                         <div class="panel-bar"><span style="width:50%"></span></div>
                     </div>
 <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Family</span>
-                            <span class="panel-value">4 TB</span>
+                            <span class="panel-plan">Custom</span>
+                            <strong data-i18n="df.storage.cVal">Mulai dari 10 TB</strong>
                         </div>
                         <div class="panel-bar"><span style="width:100%"></span></div>
                     </div>
@@ -206,16 +219,16 @@
                 </svg>
             </div>
 
-            <h2 class="section-title">Send Files by Username</h2>
+            <h2 class="section-title" data-i18n="feat.send.title">Kirim File via Nama Pengguna</h2>
 
-            <p class="feature-detail-description">
-                Send files to other Maxbyte users right inside the app. No links, no email.
+            <p class="feature-detail-description" data-i18n="df.send.desc">
+                Kirim file ke sesama pengguna Maxbyte langsung di dalam aplikasi. Tanpa tautan, tanpa email.
             </p>
 
             <ul class="detail-list">
-                    <li><span class="check">✓</span> Send files, images, videos, and audio</li>
-                    <li><span class="check">✓</span> Just type the recipient's Maxbyte username</li>
-                    <li><span class="check">✓</span> Faster and simpler than sending by email</li>
+                    <li data-i18n-html="df.send.l1"><span class="check">✓</span> Kirim file, gambar, video, dan audio</li>
+                    <li data-i18n-html="df.send.l2"><span class="check">✓</span> Cukup ketik nama pengguna Maxbyte penerima</li>
+                    <li data-i18n-html="df.send.l3"><span class="check">✓</span> Lebih cepat dan praktis daripada mengirim lewat email</li>
             </ul>
 
         </div>
@@ -229,32 +242,32 @@
                         <path d="m21 3-9.5 9.5"/><path d="M21 3 14.5 21l-3-8.5L3 9.5z"/>
                     </svg>
                 </div>
-                <span class="panel-title">Send to @username</span>
+                <span class="panel-title" data-i18n="df.send.panel">Kirim ke @namapengguna</span>
             </div>
 
             <div class="panel-rows">
                     <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Files</span>
-                            <span class="panel-pill">Supported</span>
+                            <span class="panel-plan" data-i18n="df.send.r1">File</span>
+                            <span class="panel-pill" data-i18n="df.send.supported">Didukung</span>
                         </div>
                     </div>
 <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Images</span>
-                            <span class="panel-pill">Supported</span>
+                            <span class="panel-plan" data-i18n="df.send.r2">Gambar</span>
+                            <span class="panel-pill" data-i18n="df.send.supported">Didukung</span>
                         </div>
                     </div>
 <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Videos</span>
-                            <span class="panel-pill">Supported</span>
+                            <span class="panel-plan" data-i18n="df.send.r3">Video</span>
+                            <span class="panel-pill" data-i18n="df.send.supported">Didukung</span>
                         </div>
                     </div>
 <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Audio</span>
-                            <span class="panel-pill">Supported</span>
+                            <span class="panel-plan" data-i18n="df.send.r4">Audio</span>
+                            <span class="panel-pill" data-i18n="df.send.supported">Didukung</span>
                         </div>
                     </div>
             </div>
@@ -282,17 +295,17 @@
                 </svg>
             </div>
 
-            <h2 class="section-title">File Tools</h2>
+            <h2 class="section-title" data-i18n="feat.tools.title">Alat Pengolah File</h2>
 
-            <p class="feature-detail-description">
-                Edit your files without opening another app. Change the format, shrink the size, or protect your work with a watermark.
+            <p class="feature-detail-description" data-i18n="df.tools.desc">
+                Edit file kamu tanpa perlu membuka aplikasi lain. Ubah format, perkecil ukuran, atau lindungi karyamu dengan tanda air.
             </p>
 
             <ul class="detail-list">
-                    <li><span class="check">✓</span> Convert, compress, resize, and rotate</li>
-                    <li><span class="check">✓</span> Add a watermark to protect your work</li>
-                    <li><span class="check">✓</span> Delete files you no longer need</li>
-                    <li><span class="check">✓</span> 50 conversions a day on Basic, unlimited on Family</li>
+                    <li data-i18n-html="df.tools.l1"><span class="check">✓</span> Konversi, kompres, ubah ukuran, dan putar</li>
+                    <li data-i18n-html="df.tools.l2"><span class="check">✓</span> Tambahkan tanda air untuk melindungi karyamu</li>
+                    <li data-i18n-html="df.tools.l3"><span class="check">✓</span> Hapus file yang tidak lagi kamu butuhkan</li>
+                    <li data-i18n-html="df.tools.l4"><span class="check">✓</span> 50 konversi per hari di Basic, tanpa batas di Custom</li>
             </ul>
 
         </div>
@@ -306,11 +319,11 @@
                         <path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.4 2.4-2.6-.6-.6-2.6z"/>
                     </svg>
                 </div>
-                <span class="panel-title">Everything in one place</span>
+                <span class="panel-title" data-i18n="df.tools.panel">Semua di satu tempat</span>
             </div>
 
             <div class="panel-rows">
-                    <div class="panel-row"><div class="panel-tags"><span>Convert</span><span>Compress</span><span>Resize</span><span>Rotate</span><span>Watermark</span><span>Delete</span></div></div>
+                    <div class="panel-row"><div class="panel-tags" data-i18n-html="df.tools.tags"><span>Konversi</span><span>Kompres</span><span>Ubah Ukuran</span><span>Putar</span><span>Tanda Air</span><span>Hapus</span></div></div>
             </div>
 
         </div>
@@ -336,17 +349,17 @@
                 </svg>
             </div>
 
-            <h2 class="section-title">AI Organizer</h2>
+            <h2 class="section-title" data-i18n="feat.ai.title">Pengatur AI</h2>
 
-            <p class="feature-detail-description">
-                Tell AI how you want your files organized, and it does the sorting for you. It also finds and removes duplicates.
+            <p class="feature-detail-description" data-i18n="df.ai.desc">
+                Beri tahu AI bagaimana kamu ingin file ditata, dan sistem akan langsung menyortirnya untukmu. Fitur ini juga menemukan dan menghapus file duplikat.
             </p>
 
             <ul class="detail-list">
-                    <li><span class="check">✓</span> Organizes files based on your request</li>
-                    <li><span class="check">✓</span> Detects and deletes duplicate files</li>
-                    <li><span class="check">✓</span> Saves storage and makes files easier to find</li>
-                    <li><span class="check">✓</span> Included in every plan</li>
+                    <li data-i18n-html="df.ai.l1"><span class="check">✓</span> Menata file sesuai permintaanmu</li>
+                    <li data-i18n-html="df.ai.l2"><span class="check">✓</span> Mendeteksi dan menghapus file duplikat</li>
+                    <li data-i18n-html="df.ai.l3"><span class="check">✓</span> Menghemat ruang penyimpanan dan membuat file lebih mudah ditemukan</li>
+                    <li data-i18n-html="df.ai.l4"><span class="check">✓</span> Tersedia di setiap paket</li>
             </ul>
 
         </div>
@@ -360,26 +373,26 @@
                         <path d="M12 3 14.5 9.5 21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z"/>
                     </svg>
                 </div>
-                <span class="panel-title">AI Organizer</span>
+                <span class="panel-title" data-i18n="feat.ai.title">Pengatur AI</span>
             </div>
 
             <div class="panel-rows">
                     <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">You ask</span>
-                            <span class="panel-pill">"Sort by project"</span>
+                            <span class="panel-plan" data-i18n="df.ai.r1k">Permintaan kamu</span>
+                            <span class="panel-pill" data-i18n="df.ai.r1v">"Urutkan per proyek"</span>
                         </div>
                     </div>
 <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Duplicates found</span>
-                            <span class="panel-pill">12 files</span>
+                            <span class="panel-plan" data-i18n="df.ai.r2k">Duplikat ditemukan</span>
+                            <span class="panel-pill" data-i18n="df.ai.r2v">12 file</span>
                         </div>
                     </div>
 <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Result</span>
-                            <span class="panel-pill">4 tidy folders</span>
+                            <span class="panel-plan" data-i18n="df.ai.r3k">Hasil</span>
+                            <span class="panel-pill" data-i18n="df.ai.r3v">4 folder rapi</span>
                         </div>
                     </div>
             </div>
@@ -407,16 +420,16 @@
                 </svg>
             </div>
 
-            <h2 class="section-title">Smart Search</h2>
+            <h2 class="section-title" data-i18n="feat.search.title">Pencarian Cerdas</h2>
 
-            <p class="feature-detail-description">
-                Find the file you need in seconds. Search by file type, or by the tags you added yourself.
+            <p class="feature-detail-description" data-i18n="df.search.desc">
+                Temukan file yang kamu butuhkan dalam hitungan detik. Cari berdasarkan jenis file, atau berdasarkan tag yang kamu tambahkan sendiri.
             </p>
 
             <ul class="detail-list">
-                    <li><span class="check">✓</span> Search with specific categories, like file type</li>
-                    <li><span class="check">✓</span> Add tags to your files and search by them</li>
-                    <li><span class="check">✓</span> Spend less time scrolling through folders</li>
+                    <li data-i18n-html="df.search.l1"><span class="check">✓</span> Cari dengan kategori spesifik, seperti jenis file</li>
+                    <li data-i18n-html="df.search.l2"><span class="check">✓</span> Tambahkan tag pada file dan cari berdasarkan tag tersebut</li>
+                    <li data-i18n-html="df.search.l3"><span class="check">✓</span> Menghemat waktu tanpa harus menggulir banyak folder</li>
             </ul>
 
         </div>
@@ -430,26 +443,26 @@
                         <circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>
                     </svg>
                 </div>
-                <span class="panel-title">Search</span>
+                <span class="panel-title" data-i18n="df.search.panel">Pencarian</span>
             </div>
 
             <div class="panel-rows">
                     <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Search</span>
-                            <span class="panel-pill">"brand logo"</span>
+                            <span class="panel-plan" data-i18n="df.search.r1k">Cari</span>
+                            <span class="panel-pill" data-i18n="df.search.r1v">"logo brand"</span>
                         </div>
                     </div>
 <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">File type</span>
-                            <span class="panel-pill">Images</span>
+                            <span class="panel-plan" data-i18n="df.search.r2k">Jenis file</span>
+                            <span class="panel-pill" data-i18n="df.search.r2v">Gambar</span>
                         </div>
                     </div>
 <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Tag</span>
-                            <span class="panel-pill">#client-work</span>
+                            <span class="panel-plan" data-i18n="df.search.r3k">Tag</span>
+                            <span class="panel-pill" data-i18n="df.search.r3v">#proyek-klien</span>
                         </div>
                     </div>
             </div>
@@ -477,16 +490,16 @@
                 </svg>
             </div>
 
-            <h2 class="section-title">Safe Downloads</h2>
+            <h2 class="section-title" data-i18n="feat.safe.title">Unduhan Aman</h2>
 
-            <p class="feature-detail-description">
-                Every file is checked for viruses before you download it, so your device and your work stay protected.
+            <p class="feature-detail-description" data-i18n="df.safe.desc">
+                Setiap file diperiksa dari virus sebelum kamu mengunduhnya, sehingga perangkat dan pekerjaanmu tetap terlindungi.
             </p>
 
             <ul class="detail-list">
-                    <li><span class="check">✓</span> Virus check on every download</li>
-                    <li><span class="check">✓</span> Protects your device and your project files</li>
-                    <li><span class="check">✓</span> No extra tools needed</li>
+                    <li data-i18n-html="df.safe.l1"><span class="check">✓</span> Pemeriksaan virus pada setiap unduhan</li>
+                    <li data-i18n-html="df.safe.l2"><span class="check">✓</span> Melindungi perangkat dan file proyekmu</li>
+                    <li data-i18n-html="df.safe.l3"><span class="check">✓</span> Tidak memerlukan alat tambahan</li>
             </ul>
 
         </div>
@@ -500,25 +513,25 @@
                         <path d="M12 3 20 7v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="m9 12 2 2 4-4"/>
                     </svg>
                 </div>
-                <span class="panel-title">Download check</span>
+                <span class="panel-title" data-i18n="df.safe.panel">Pemeriksaan unduhan</span>
             </div>
 
             <div class="panel-rows">
                     <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Brand_Identity.png</span>
-                            <span class="panel-pill">Scanned</span>
+                            <span class="panel-plan" data-i18n="df.safe.r1k">Identitas_Brand.png</span>
+                            <span class="panel-pill" data-i18n="df.safe.r1v">Dipindai</span>
                         </div>
                     </div>
 <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Project_Proposal.pdf</span>
-                            <span class="panel-pill">Clean</span>
+                            <span class="panel-plan" data-i18n="df.safe.r2k">Proposal_Proyek.pdf</span>
+                            <span class="panel-pill" data-i18n="df.safe.r2v">Aman</span>
                         </div>
                     </div>
 <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Ready to download</span>
+                            <span class="panel-plan" data-i18n="df.safe.r3k">Siap diunduh</span>
                             <span class="panel-pill">✓</span>
                         </div>
                     </div>
@@ -547,16 +560,16 @@
                 </svg>
             </div>
 
-            <h2 class="section-title">Task Progress</h2>
+            <h2 class="section-title" data-i18n="feat.tasks.title">Progres Tugas</h2>
 
-            <p class="feature-detail-description">
-                Follow your project step by step with a simple, linear progress view, so deadlines stay under control.
+            <p class="feature-detail-description" data-i18n="df.tasks.desc">
+                Ikuti proyekmu langkah demi langkah dengan tampilan progres linear yang sederhana, sehingga tenggat waktu selalu terkendali.
             </p>
 
             <ul class="detail-list">
-                    <li><span class="check">✓</span> A clear, linear flow that is easy to follow</li>
-                    <li><span class="check">✓</span> See what is done and what is next</li>
-                    <li><span class="check">✓</span> Keep deadlines under control</li>
+                    <li data-i18n-html="df.tasks.l1"><span class="check">✓</span> Alur linear yang jelas dan mudah diikuti</li>
+                    <li data-i18n-html="df.tasks.l2"><span class="check">✓</span> Lihat apa yang sudah selesai dan langkah selanjutnya</li>
+                    <li data-i18n-html="df.tasks.l3"><span class="check">✓</span> Jaga tenggat waktu tetap terkendali</li>
             </ul>
 
         </div>
@@ -570,28 +583,28 @@
                         <path d="m4 6 2 2 3-3"/><path d="m4 14 2 2 3-3"/><path d="M13 7h7M13 15h7"/>
                     </svg>
                 </div>
-                <span class="panel-title">Project progress</span>
+                <span class="panel-title" data-i18n="df.tasks.panel">Progres proyek</span>
             </div>
 
             <div class="panel-rows">
                     <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Draft</span>
-                            <span class="panel-value">Done</span>
+                            <span class="panel-plan" data-i18n="df.tasks.r1k">Draf</span>
+                            <span class="panel-value" data-i18n="df.tasks.r1v">Selesai</span>
                         </div>
                         <div class="panel-bar"><span style="width:100%"></span></div>
                     </div>
 <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Review</span>
-                            <span class="panel-value">In progress</span>
+                            <span class="panel-plan" data-i18n="df.tasks.r2k">Tinjauan</span>
+                            <span class="panel-value" data-i18n="df.tasks.r2v">Sedang berjalan</span>
                         </div>
                         <div class="panel-bar"><span style="width:60%"></span></div>
                     </div>
 <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Final delivery</span>
-                            <span class="panel-value">Next</span>
+                            <span class="panel-plan" data-i18n="df.tasks.r3k">Pengiriman akhir</span>
+                            <span class="panel-value" data-i18n="df.tasks.r3v">Berikutnya</span>
                         </div>
                         <div class="panel-bar"><span style="width:15%"></span></div>
                     </div>
@@ -620,16 +633,16 @@
                 </svg>
             </div>
 
-            <h2 class="section-title">File History</h2>
+            <h2 class="section-title" data-i18n="feat.history.title">Riwayat File</h2>
 
-            <p class="feature-detail-description">
-                See every change made to a file, and go back to an earlier version whenever you need to.
+            <p class="feature-detail-description" data-i18n="df.history.desc">
+                Lihat setiap perubahan yang dilakukan pada file, dan kembali ke versi sebelumnya kapan pun kamu membutuhkannya.
             </p>
 
             <ul class="detail-list">
-                    <li><span class="check">✓</span> View the history of changes to each file</li>
-                    <li><span class="check">✓</span> Restore a previous version in one click</li>
-                    <li><span class="check">✓</span> Never lose work after a wrong edit</li>
+                    <li data-i18n-html="df.history.l1"><span class="check">✓</span> Lihat riwayat perubahan pada setiap file</li>
+                    <li data-i18n-html="df.history.l2"><span class="check">✓</span> Pulihkan versi sebelumnya hanya dengan satu klik</li>
+                    <li data-i18n-html="df.history.l3"><span class="check">✓</span> Tidak perlu khawatir kehilangan pekerjaan setelah salah sunting</li>
             </ul>
 
         </div>
@@ -643,30 +656,30 @@
                         <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/>
                     </svg>
                 </div>
-                <span class="panel-title">Version history</span>
+                <span class="panel-title" data-i18n="df.history.panel">Riwayat versi</span>
             </div>
 
             <div class="panel-rows">
                     <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Version 3</span>
-                            <span class="panel-pill">Current</span>
+                            <span class="panel-plan" data-i18n="df.history.v3">Versi 3</span>
+                            <span class="panel-pill" data-i18n="df.history.curr">Saat ini</span>
                         </div>
-                        <p class="panel-sub">Today, 14:20</p>
+                        <p class="panel-sub" data-i18n="df.history.t1">Hari ini, 14:20</p>
                     </div>
 <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Version 2</span>
-                            <span class="panel-pill">Restore</span>
+                            <span class="panel-plan" data-i18n="df.history.v2">Versi 2</span>
+                            <span class="panel-pill" data-i18n="df.history.rest">Pulihkan</span>
                         </div>
-                        <p class="panel-sub">Yesterday, 09:05</p>
+                        <p class="panel-sub" data-i18n="df.history.t2">Kemarin, 09:05</p>
                     </div>
 <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Version 1</span>
-                            <span class="panel-pill">Restore</span>
+                            <span class="panel-plan" data-i18n="df.history.v1">Versi 1</span>
+                            <span class="panel-pill" data-i18n="df.history.rest">Pulihkan</span>
                         </div>
-                        <p class="panel-sub">2 days ago, 17:40</p>
+                        <p class="panel-sub" data-i18n="df.history.t3">2 hari lalu, 17:40</p>
                     </div>
             </div>
 
@@ -693,16 +706,16 @@
                 </svg>
             </div>
 
-            <h2 class="section-title">Archive</h2>
+            <h2 class="section-title" data-i18n="feat.archive.title">Arsip</h2>
 
-            <p class="feature-detail-description">
-                Keep files you do not need right now without deleting them. Your workspace stays tidy, and nothing important is lost.
+            <p class="feature-detail-description" data-i18n="df.archive.desc">
+                Simpan file yang belum kamu perlukan sekarang tanpa menghapusnya. Ruang kerjamu tetap rapi, dan tidak ada hal penting yang hilang.
             </p>
 
             <ul class="detail-list">
-                    <li><span class="check">✓</span> Move files out of the way, but keep them</li>
-                    <li><span class="check">✓</span> Keep important files safe, even when unused</li>
-                    <li><span class="check">✓</span> Bring archived files back anytime</li>
+                    <li data-i18n-html="df.archive.l1"><span class="check">✓</span> Pindahkan file dari tampilan utama, namun tetap menyimpannya</li>
+                    <li data-i18n-html="df.archive.l2"><span class="check">✓</span> Jaga file penting tetap aman, meskipun sedang tidak digunakan</li>
+                    <li data-i18n-html="df.archive.l3"><span class="check">✓</span> Kembalikan file yang diarsipkan kapan saja</li>
             </ul>
 
         </div>
@@ -716,23 +729,23 @@
                         <rect x="3" y="4" width="18" height="4" rx="1"/><path d="M5 8v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8"/><path d="M10 12h4"/>
                     </svg>
                 </div>
-                <span class="panel-title">Archive</span>
+                <span class="panel-title" data-i18n="feat.archive.title">Arsip</span>
             </div>
 
             <div class="panel-rows">
                     <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Old_Logo_v1.psd</span>
-                            <span class="panel-pill">Archived</span>
+                            <span class="panel-plan" data-i18n="df.archive.f1">Logo_Lama_v1.psd</span>
+                            <span class="panel-pill" data-i18n="df.archive.pill">Diarsipkan</span>
                         </div>
-                        <p class="panel-sub">Out of the way, still yours</p>
+                        <p class="panel-sub" data-i18n="df.archive.sub">Tersimpan rapi, tetap milikmu</p>
                     </div>
 <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Poster_Draft.pdf</span>
-                            <span class="panel-pill">Archived</span>
+                            <span class="panel-plan" data-i18n="df.archive.f2">Draf_Poster.pdf</span>
+                            <span class="panel-pill" data-i18n="df.archive.pill">Diarsipkan</span>
                         </div>
-                        <p class="panel-sub">Out of the way, still yours</p>
+                        <p class="panel-sub" data-i18n="df.archive.sub">Tersimpan rapi, tetap milikmu</p>
                     </div>
             </div>
 
@@ -759,16 +772,16 @@
                 </svg>
             </div>
 
-            <h2 class="section-title">Recycle Bin</h2>
+            <h2 class="section-title" data-i18n="feat.recycle.title">Tempat Sampah</h2>
 
-            <p class="feature-detail-description">
-                Deleted something by mistake? Deleted files wait in the recycle bin, so you can get them back.
+            <p class="feature-detail-description" data-i18n="df.recycle.desc">
+                Tidak sengaja menghapus sesuatu? File yang dihapus akan tersimpan di tempat sampah terlebih dahulu, sehingga kamu dapat mengembalikannya.
             </p>
 
             <ul class="detail-list">
-                    <li><span class="check">✓</span> Deleted files go to the recycle bin first</li>
-                    <li><span class="check">✓</span> Restore a file with one click</li>
-                    <li><span class="check">✓</span> Peace of mind when cleaning up your files</li>
+                    <li data-i18n-html="df.recycle.l1"><span class="check">✓</span> File yang dihapus masuk ke tempat sampah terlebih dahulu</li>
+                    <li data-i18n-html="df.recycle.l2"><span class="check">✓</span> Pulihkan file hanya dengan satu klik</li>
+                    <li data-i18n-html="df.recycle.l3"><span class="check">✓</span> Ketenangan pikiran saat merapikan file kamu</li>
             </ul>
 
         </div>
@@ -782,23 +795,23 @@
                         <path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="m6 6 1 14h10l1-14"/><path d="M10 11v5M14 11v5"/>
                     </svg>
                 </div>
-                <span class="panel-title">Recycle bin</span>
+                <span class="panel-title" data-i18n="df.recycle.panel">Tempat sampah</span>
             </div>
 
             <div class="panel-rows">
                     <div class="panel-row">
                         <div class="panel-row-top">
                             <span class="panel-plan">Moodboard.pdf</span>
-                            <span class="panel-pill">Restore</span>
+                            <span class="panel-pill" data-i18n="df.history.rest">Pulihkan</span>
                         </div>
-                        <p class="panel-sub">Deleted 2 days ago</p>
+                        <p class="panel-sub" data-i18n="df.recycle.t1">Dihapus 2 hari lalu</p>
                     </div>
 <div class="panel-row">
                         <div class="panel-row-top">
                             <span class="panel-plan">Logo_Final.png</span>
-                            <span class="panel-pill">Restore</span>
+                            <span class="panel-pill" data-i18n="df.history.rest">Pulihkan</span>
                         </div>
-                        <p class="panel-sub">Deleted today</p>
+                        <p class="panel-sub" data-i18n="df.recycle.t2">Dihapus hari ini</p>
                     </div>
             </div>
 
@@ -825,16 +838,16 @@
                 </svg>
             </div>
 
-            <h2 class="section-title">Share Workspace by Link</h2>
+            <h2 class="section-title" data-i18n="feat.share.title">Bagikan Ruang Kerja via Tautan</h2>
 
-            <p class="feature-detail-description">
-                Invite the people you work with. Share a workspace with a link, and choose whether they can view or edit.
+            <p class="feature-detail-description" data-i18n="df.share.desc">
+                Undang rekan kerjamu. Bagikan ruang kerja dengan tautan, dan tentukan apakah mereka hanya dapat melihat atau ikut mengedit.
             </p>
 
             <ul class="detail-list">
-                    <li><span class="check">✓</span> Share a workspace with specific people</li>
-                    <li><span class="check">✓</span> Let them view, or let them edit files</li>
-                    <li><span class="check">✓</span> Work together without sending files back and forth</li>
+                    <li data-i18n-html="df.share.l1"><span class="check">✓</span> Bagikan ruang kerja dengan orang-orang tertentu</li>
+                    <li data-i18n-html="df.share.l2"><span class="check">✓</span> Izinkan mereka untuk melihat, atau mengedit file</li>
+                    <li data-i18n-html="df.share.l3"><span class="check">✓</span> Bekerja sama tanpa perlu mengirim file bolak-balik</li>
             </ul>
 
         </div>
@@ -848,26 +861,26 @@
                         <path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/>
                     </svg>
                 </div>
-                <span class="panel-title">Share workspace</span>
+                <span class="panel-title" data-i18n="df.share.panel">Bagikan ruang kerja</span>
             </div>
 
             <div class="panel-rows">
                     <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Design Team</span>
-                            <span class="panel-pill">Link on</span>
+                            <span class="panel-plan" data-i18n="df.share.r1k">Tim Desain</span>
+                            <span class="panel-pill" data-i18n="df.share.r1v">Tautan aktif</span>
                         </div>
                     </div>
 <div class="panel-row">
                         <div class="panel-row-top">
                             <span class="panel-plan">Anna</span>
-                            <span class="panel-pill">Can edit</span>
+                            <span class="panel-pill" data-i18n="df.share.r2v">Bisa mengedit</span>
                         </div>
                     </div>
 <div class="panel-row">
                         <div class="panel-row-top">
                             <span class="panel-plan">Ben</span>
-                            <span class="panel-pill">Can view</span>
+                            <span class="panel-pill" data-i18n="df.share.r3v">Bisa melihat</span>
                         </div>
                     </div>
             </div>
@@ -895,16 +908,16 @@
                 </svg>
             </div>
 
-            <h2 class="section-title">Customizable Background</h2>
+            <h2 class="section-title" data-i18n="feat.bg.title">Latar Belakang Kustom</h2>
 
-            <p class="feature-detail-description">
-                Make your workspace feel like yours. Choose a background that matches your style, so working feels more comfortable.
+            <p class="feature-detail-description" data-i18n="df.bg.desc">
+                Jadikan ruang kerja terasa benar-benar milikmu. Pilih latar belakang yang sesuai dengan gayamu agar bekerja terasa lebih nyaman.
             </p>
 
             <ul class="detail-list">
-                    <li><span class="check">✓</span> Change the look of your workspace</li>
-                    <li><span class="check">✓</span> Pick a style that suits your mood</li>
-                    <li><span class="check">✓</span> A more personal, comfortable place to work</li>
+                    <li data-i18n-html="df.bg.l1"><span class="check">✓</span> Ubah tampilan ruang kerja kamu</li>
+                    <li data-i18n-html="df.bg.l2"><span class="check">✓</span> Pilih gaya yang sesuai dengan suasana hatimu</li>
+                    <li data-i18n-html="df.bg.l3"><span class="check">✓</span> Tempat bekerja yang lebih personal dan nyaman</li>
             </ul>
 
         </div>
@@ -918,11 +931,11 @@
                         <rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/>
                     </svg>
                 </div>
-                <span class="panel-title">Background</span>
+                <span class="panel-title" data-i18n="df.bg.panel">Latar Belakang</span>
             </div>
 
             <div class="panel-rows">
-                    <div class="panel-row"><div class="panel-tags"><span>Ocean</span><span>Sunset</span><span>Minimal</span><span>Forest</span><span>Night</span></div></div>
+                    <div class="panel-row"><div class="panel-tags" data-i18n-html="df.bg.tags"><span>Samudra</span><span>Senja</span><span>Minimalis</span><span>Hutan</span><span>Malam</span></div></div>
             </div>
 
         </div>
@@ -948,16 +961,16 @@
                 </svg>
             </div>
 
-            <h2 class="section-title">Free & Affordable Plans</h2>
+            <h2 class="section-title" data-i18n-html="feat.plans.title">Paket Gratis &amp; Terjangkau</h2>
 
-            <p class="feature-detail-description">
-                Start without paying anything, and upgrade only when you need more. Our plans are made to be friendly to your wallet.
+            <p class="feature-detail-description" data-i18n="df.plans.desc">
+                Mulai tanpa biaya apa pun, dan tingkatkan hanya ketika kamu membutuhkan lebih banyak. Paket kami dirancang ramah di kantongmu.
             </p>
 
             <ul class="detail-list">
-                    <li><span class="check">✓</span> Start free with the Basic plan</li>
-                    <li><span class="check">✓</span> Upgrade to Pro or Family when you need more</li>
-                    <li><span class="check">✓</span> Prices that students and freelancers can afford</li>
+                    <li data-i18n-html="df.plans.l1"><span class="check">✓</span> Mulai gratis dengan paket Basic</li>
+                    <li data-i18n-html="df.plans.l2"><span class="check">✓</span> Tingkatkan ke Pro atau Custom saat membutuhkan ruang lebih</li>
+                    <li data-i18n-html="df.plans.l3"><span class="check">✓</span> Harga yang terjangkau bagi mahasiswa dan pekerja lepas</li>
             </ul>
 
         </div>
@@ -971,26 +984,26 @@
                         <path d="M20 12 12 20 4 12V4h8z"/><circle cx="8.5" cy="8.5" r="1.2"/>
                     </svg>
                 </div>
-                <span class="panel-title">Plans</span>
+                <span class="panel-title" data-i18n="df.plans.panel">Paket</span>
             </div>
 
             <div class="panel-rows">
                     <div class="panel-row">
                         <div class="panel-row-top">
                             <span class="panel-plan">Basic</span>
-                            <span class="panel-pill">Free</span>
+                            <span class="panel-pill" data-i18n="price.free">Gratis</span>
                         </div>
                     </div>
-<div class="panel-row">
+            <div class="panel-row">
                         <div class="panel-row-top">
                             <span class="panel-plan">Pro</span>
-                            <span class="panel-pill">Rp27.000 / month</span>
+                            <span class="panel-pill" data-i18n="df.plans.proVal">Rp27.000 / bulan</span>
                         </div>
                     </div>
-<div class="panel-row">
+            <div class="panel-row">
                         <div class="panel-row-top">
-                            <span class="panel-plan">Family</span>
-                            <span class="panel-pill">Rp69.000 / month</span>
+                            <span class="panel-plan">Custom</span>
+                            <span class="panel-pill" data-i18n="df.plans.famVal">Rp69.000 / bulan</span>
                         </div>
                     </div>
             </div>
@@ -1012,20 +1025,20 @@
 
         <div class="ai-banner-content">
 
-            <h2>
-                Ready to Work<br>
-                Faster?
+            <h2 data-i18n-html="df.ctaTitle">
+                Siap Bekerja<br>
+                Lebih Cepat?
             </h2>
 
-            <p>
-                Start free with 1 TB of storage and upgrade
-                whenever you need more space.
+            <p data-i18n="df.ctaDesc">
+                Mulai gratis dengan penyimpanan 1,5 TB dan tingkatkan
+                kapan saja saat kamu membutuhkan ruang lebih.
             </p>
 
         </div>
 
-        <a href="index.html#pricing" class="btn">
-            See Pricing →
+        <a href="index.html#pricing" class="btn" data-i18n="df.ctaBtn">
+            Lihat Paket →
         </a>
 
     </div>
@@ -1047,42 +1060,42 @@
                 <img src="final_logo_2.png" class="footer-logo" alt="Maxbyte">
             </a>
 
-            <p class="footer-description">
-                Store, send, and process your creative files
-                in one place, so your work gets done faster.
+            <p class="footer-description" data-i18n="footer.descWork">
+                Simpan, kirim, dan olah file kreatifmu
+                di satu tempat, agar pekerjaanmu selesai lebih cepat.
             </p>
 
         </div>
 
         <div class="footer-column">
 
-            <h4>Explore</h4>
+            <h4 data-i18n="footer.explore">Jelajahi</h4>
 
-            <a href="index.html#home">Home</a>
-            <a href="detail_about.html">About Us</a>
-            <a href="detail_features.html">Features</a>
-            <a href="index.html#pricing">Pricing</a>
-
-        </div>
-
-        <div class="footer-column">
-
-            <h4>Resources</h4>
-
-            <a href="index.html#faq">FAQ</a>
-            <a href="#ai">AI Organizer</a>
-            <a href="#send">File Sharing</a>
-            <a href="#storage">Cloud Storage</a>
+            <a href="index.html#home" data-i18n="nav.home">Beranda</a>
+            <a href="detail_about.html" data-i18n="nav.about">Tentang Kami</a>
+            <a href="detail_features.html" data-i18n="nav.features">Fitur</a>
+            <a href="index.html#pricing" data-i18n="nav.pricing">Paket</a>
 
         </div>
 
         <div class="footer-column">
 
-            <h4>Account</h4>
+            <h4 data-i18n="footer.resources">Sumber Daya</h4>
 
-            <a href="#login">Log in</a>
-            <a href="#signup">Get Started</a>
-            <a href="index.html#pricing">Subscription</a>
+            <a href="index.html#faq" data-i18n="nav.faq">FAQ</a>
+            <a href="#ai" data-i18n="footer.ai">Pengatur AI</a>
+            <a href="#send" data-i18n="footer.sharing">Berbagi File</a>
+            <a href="#storage" data-i18n="footer.cloud">Penyimpanan Cloud</a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h4 data-i18n="footer.account">Akun</h4>
+
+            <a href="#login" data-i18n="nav.login">Masuk</a>
+            <a href="#signup" data-i18n="footer.signup">Mulai</a>
+            <a href="index.html#pricing" data-i18n="footer.sub">Langganan</a>
 
         </div>
 
@@ -1090,9 +1103,9 @@
 
     <div class="footer-bottom">
 
-        <p>© 2026 Maxbyte. All rights reserved.</p>
+        <p data-i18n="footer.copy">© 2026 Maxbyte. Hak cipta dilindungi.</p>
 
-        <p>Built for creative work.</p>
+        <p data-i18n="footer.tagWork">Dibangun untuk pekerjaan kreatif.</p>
 
     </div>
 
@@ -1101,6 +1114,7 @@
 
 <!-- JavaScript -->
 <script src="detail_features.js"></script>
+<script src="i18n.js"></script>
 
 </body>
 </html>

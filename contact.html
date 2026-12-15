@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Contact Us | Maxbyte</title>
+    <title data-i18n-title="title.contact">Hubungi Kami | Maxbyte</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,21 +32,26 @@
     </a>
 
     <nav class="nav-links">
-        <a href="index.html#home">Home</a>
-        <a href="detail_about.html">About Us</a>
-        <a href="detail_features.html">Features</a>
-        <a href="detail_pricing.html">Pricing</a>
-        <a href="index.html#faq">FAQ</a>
-        <a href="contact.html" class="active" aria-current="page">Contact Us</a>
+        <a href="index.html#home" data-i18n="nav.home">Beranda</a>
+        <a href="detail_about.html" data-i18n="nav.about">Tentang Kami</a>
+        <a href="detail_features.html" data-i18n="nav.features">Fitur</a>
+        <a href="detail_pricing.html" data-i18n="nav.pricing">Paket</a>
+        <a href="index.html#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="contact.html" class="active" aria-current="page" data-i18n="nav.contact">Hubungi Kami</a>
     </nav>
 
     <div class="nav-actions">
-        <a href="login.html" class="login">Log In</a>
-        <a href="getstarted.html" class="nav-cta">Get Started →</a>
+        <div class="lang-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria="nav.langAria">
+            <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="login.html" class="login" data-i18n="nav.login">Masuk</a>
+        <a href="getstarted.html" class="nav-cta" data-i18n="nav.cta">Mulai →</a>
     </div>
 
     <button class="menu-toggle" id="menuToggle"
-            aria-label="Open navigation"
+            aria-label="Buka navigasi"
+            data-i18n-aria="nav.menuAria"
             aria-expanded="false">
 
         <svg viewBox="0 0 24 24" fill="none"
@@ -58,14 +63,21 @@
     </button>
 
     <nav class="mobile-nav" id="mobileNav">
-        <a href="index.html#home">Home</a>
-        <a href="detail_about.html">About Us</a>
-        <a href="detail_features.html">Features</a>
-        <a href="detail_pricing.html">Pricing</a>
-        <a href="index.html#faq">FAQ</a>
-        <a href="contact.html" class="active" aria-current="page">Contact</a>
-        <a href="login.html">Log in</a>
-        <a href="getstarted.html" class="mobile-cta">Get Started →</a>
+        <a href="index.html#home" data-i18n="nav.home">Beranda</a>
+        <a href="detail_about.html" data-i18n="nav.about">Tentang Kami</a>
+        <a href="detail_features.html" data-i18n="nav.features">Fitur</a>
+        <a href="detail_pricing.html" data-i18n="nav.pricing">Paket</a>
+        <a href="index.html#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="contact.html" class="active" aria-current="page" data-i18n="nav.contact">Hubungi Kami</a>
+        <div class="mobile-lang-row">
+            <span data-i18n="nav.langLabel">Bahasa</span>
+            <div class="lang-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria="nav.langAria">
+                <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+                <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+            </div>
+        </div>
+        <a href="login.html" data-i18n="nav.login">Masuk</a>
+        <a href="getstarted.html" class="mobile-cta" data-i18n="nav.cta">Mulai →</a>
     </nav>
 
 </header>
@@ -79,16 +91,16 @@
 
     <div class="contact-head">
 
-        <p class="section-label">Contact Us</p>
+        <p class="section-label" data-i18n="nav.contact">Hubungi Kami</p>
 
-        <h1>
-            Got a Question?<br>
-            <span>Let's Talk.</span>
+        <h1 data-i18n-html="ct.title">
+            Ada Pertanyaan?<br>
+            <span>Mari Berbincang.</span>
         </h1>
 
-        <p class="section-description">
-            Questions about plans, features, or your account? Send us a
-            message and our team will get back to you within 1-2 business days.
+        <p class="section-description" data-i18n="ct.desc">
+            Punya pertanyaan tentang paket, fitur, atau akun kamu? Kirimkan
+            pesan kepada kami dan tim kami akan membalas dalam 1–2 hari kerja.
         </p>
 
     </div>
@@ -105,35 +117,35 @@
                 <div class="form-row">
 
                     <div class="form-field">
-                        <label for="cName">Full name</label>
-                        <input type="text" id="cName" name="name" placeholder="Your name" required>
+                        <label for="cName" data-i18n="ct.nameLabel">Nama lengkap</label>
+                        <input type="text" id="cName" name="name" placeholder="Nama kamu" data-i18n-placeholder="ct.namePh" required>
                     </div>
 
                     <div class="form-field">
                         <label for="cEmail">Email</label>
-                        <input type="email" id="cEmail" name="email" placeholder="you@email.com" required>
+                        <input type="email" id="cEmail" name="email" placeholder="kamu@email.com" data-i18n-placeholder="ct.emailPh" required>
                     </div>
 
                 </div>
 
                 <div class="form-field">
-                    <label for="cTopic">What can we help with?</label>
+                    <label for="cTopic" data-i18n="ct.topicLabel">Apa yang bisa kami bantu?</label>
                     <select id="cTopic" name="topic">
-                        <option>General question</option>
-                        <option>Pricing &amp; plans</option>
-                        <option>Technical support</option>
-                        <option>Partnership</option>
-                        <option>Other</option>
+                        <option data-i18n="ct.opt1">Pertanyaan umum</option>
+                        <option data-i18n-html="ct.opt2">Harga &amp; paket</option>
+                        <option data-i18n="ct.opt3">Dukungan teknis</option>
+                        <option data-i18n="ct.opt4">Kemitraan</option>
+                        <option data-i18n="ct.opt5">Lainnya</option>
                     </select>
                 </div>
 
                 <div class="form-field">
-                    <label for="cMessage">Message</label>
+                    <label for="cMessage" data-i18n="ct.msgLabel">Pesan</label>
                     <textarea id="cMessage" name="message" rows="5"
-                              placeholder="Tell us how we can help…" required></textarea>
+                              placeholder="Beri tahu kami bagaimana kami dapat membantu…" data-i18n-placeholder="ct.msgPh" required></textarea>
                 </div>
 
-                <button type="submit" class="btn contact-submit">Send message →</button>
+                <button type="submit" class="btn contact-submit" data-i18n="ct.submit">Kirim pesan →</button>
 
             </form>
 
@@ -144,14 +156,14 @@
                          stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
                 </div>
 
-                <h3>Message sent!</h3>
+                <h3 data-i18n="ct.sentTitle">Pesan terkirim!</h3>
 
                 <p>
-                    Thank you, <strong id="successName">friend</strong>. Our team
-                    will reply within 1-2 business days.
+                    <span data-i18n="ct.sentPrefix">Terima kasih, </span><strong id="successName">teman</strong><span data-i18n="ct.sentSuffix">. Tim kami
+                    akan membalas dalam 1–2 hari kerja.</span>
                 </p>
 
-                <button type="button" class="btn btn-outline" id="contactAgain">Send another message</button>
+                <button type="button" class="btn btn-outline" id="contactAgain" data-i18n="ct.sentAgain">Kirim pesan lain</button>
 
             </div>
 
@@ -162,7 +174,7 @@
 
         <aside class="contact-panel">
 
-            <p class="panel-heading">Reach us directly</p>
+            <p class="panel-heading" data-i18n="ct.panelHead">Hubungi kami langsung</p>
 
             <ul class="contact-list">
                 <li class="contact-item">
@@ -201,8 +213,8 @@
                              stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
                     </div>
                     <div>
-                        <p class="contact-label">Location</p>
-                        <span>Bunda Mulia University, South Tangerang</span>
+                        <p class="contact-label" data-i18n="ct.locLabel">Lokasi</p>
+                        <span data-i18n="ct.locVal">Universitas Bunda Mulia, Tangerang Selatan</span>
                     </div>
                 </li>
                 <li class="contact-item">
@@ -211,8 +223,8 @@
                              stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
                     </div>
                     <div>
-                        <p class="contact-label">Working hours</p>
-                        <span>Mon - Fri, 09.00 - 17.00 WIB</span>
+                        <p class="contact-label" data-i18n="ct.hoursLabel">Jam operasional</p>
+                        <span data-i18n="ct.hoursVal">Sen - Jum, 09.00 - 17.00 WIB</span>
                     </div>
                 </li>
             </ul>
@@ -223,8 +235,8 @@
 
 
     <div class="contact-faq">
-        <p>Looking for a quick answer? Many questions are already answered in our FAQ.</p>
-        <a href="index.html#faq" class="btn btn-outline">Visit FAQ →</a>
+        <p data-i18n="ct.faqText">Mencari jawaban cepat? Banyak pertanyaan sudah terjawab di halaman FAQ kami.</p>
+        <a href="index.html#faq" class="btn btn-outline" data-i18n="ct.faqBtn">Kunjungi FAQ →</a>
     </div>
 
 </section>
@@ -244,42 +256,42 @@
                 <img src="final_logo_2.png" class="footer-logo" alt="Maxbyte">
             </a>
 
-            <p class="footer-description">
-                Store, send, and process your creative files
-                in one place, so your work gets done faster.
+            <p class="footer-description" data-i18n="footer.descWork">
+                Simpan, kirim, dan olah file kreatifmu
+                di satu tempat, agar pekerjaanmu selesai lebih cepat.
             </p>
 
         </div>
 
         <div class="footer-column">
 
-            <h4>Explore</h4>
+            <h4 data-i18n="footer.explore">Jelajahi</h4>
 
-            <a href="index.html#home">Home</a>
-            <a href="detail_about.html">About Us</a>
-            <a href="detail_features.html">Features</a>
-            <a href="detail_pricing.html">Pricing</a>
-
-        </div>
-
-        <div class="footer-column">
-
-            <h4>Resources</h4>
-
-            <a href="index.html#faq">FAQ</a>
-            <a href="#ai">AI Organizer</a>
-            <a href="#send">File Sharing</a>
-            <a href="#storage">Cloud Storage</a>
+            <a href="index.html#home" data-i18n="nav.home">Beranda</a>
+            <a href="detail_about.html" data-i18n="nav.about">Tentang Kami</a>
+            <a href="detail_features.html" data-i18n="nav.features">Fitur</a>
+            <a href="detail_pricing.html" data-i18n="nav.pricing">Paket</a>
 
         </div>
 
         <div class="footer-column">
 
-            <h4>Account</h4>
+            <h4 data-i18n="footer.resources">Sumber Daya</h4>
 
-            <a href="login.html">Log in</a>
-            <a href="getstarted.html">Get Started</a>
-            <a href="detail_pricing.html">Subscription</a>
+            <a href="index.html#faq" data-i18n="nav.faq">FAQ</a>
+            <a href="#ai" data-i18n="footer.ai">Pengatur AI</a>
+            <a href="#send" data-i18n="footer.sharing">Berbagi File</a>
+            <a href="#storage" data-i18n="footer.cloud">Penyimpanan Cloud</a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h4 data-i18n="footer.account">Akun</h4>
+
+            <a href="login.html" data-i18n="nav.login">Masuk</a>
+            <a href="getstarted.html" data-i18n="footer.signup">Mulai</a>
+            <a href="detail_pricing.html" data-i18n="footer.sub">Langganan</a>
 
         </div>
 
@@ -287,9 +299,9 @@
 
     <div class="footer-bottom">
 
-        <p>© 2026 Maxbyte. All rights reserved.</p>
+        <p data-i18n="footer.copy">© 2026 Maxbyte. Hak cipta dilindungi.</p>
 
-        <p>Built for creative work.</p>
+        <p data-i18n="footer.tagWork">Dibangun untuk pekerjaan kreatif.</p>
 
     </div>
 
@@ -298,6 +310,7 @@
 
 <!-- JavaScript -->
 <script src="contact.js"></script>
+<script src="i18n.js"></script>
 
 </body>
 </html>

@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Pricing | Maxbyte</title>
+    <title data-i18n-title="title.pricing">Paket &amp; Harga | Maxbyte</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,21 +32,26 @@
     </a>
 
     <nav class="nav-links">
-        <a href="index.html#home">Home</a>
-        <a href="detail_about.html">About Us</a>
-        <a href="detail_features.html">Features</a>
-        <a href="detail_pricing.html" class="active" aria-current="page">Pricing</a>
-        <a href="index.html#faq">FAQ</a>
-        <a href="contact.html">Contact Us</a>
+        <a href="index.html#home" data-i18n="nav.home">Beranda</a>
+        <a href="detail_about.html" data-i18n="nav.about">Tentang Kami</a>
+        <a href="detail_features.html" data-i18n="nav.features">Fitur</a>
+        <a href="detail_pricing.html" class="active" aria-current="page" data-i18n="nav.pricing">Paket</a>
+        <a href="index.html#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="contact.html" data-i18n="nav.contact">Hubungi Kami</a>
     </nav>
 
     <div class="nav-actions">
-        <a href="login.html" class="login">Log In</a>
-        <a href="getstarted.html" class="nav-cta">Get Started →</a>
+        <div class="lang-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria="nav.langAria">
+            <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="login.html" class="login" data-i18n="nav.login">Masuk</a>
+        <a href="getstarted.html" class="nav-cta" data-i18n="nav.cta">Mulai →</a>
     </div>
 
     <button class="menu-toggle" id="menuToggle"
-            aria-label="Open navigation"
+            aria-label="Buka navigasi"
+            data-i18n-aria="nav.menuAria"
             aria-expanded="false">
 
         <svg viewBox="0 0 24 24" fill="none"
@@ -58,13 +63,21 @@
     </button>
 
     <nav class="mobile-nav" id="mobileNav">
-        <a href="index.html#home">Home</a>
-        <a href="detail_about.html">About Us</a>
-        <a href="detail_features.html">Features</a>
-        <a href="detail_pricing.html" class="active" aria-current="page">Pricing</a>
-        <a href="index.html#faq">FAQ</a>
-        <a href="login.html">Log in</a>
-        <a href="#plans" class="mobile-cta">Get Started →</a>
+        <a href="index.html#home" data-i18n="nav.home">Beranda</a>
+        <a href="detail_about.html" data-i18n="nav.about">Tentang Kami</a>
+        <a href="detail_features.html" data-i18n="nav.features">Fitur</a>
+        <a href="detail_pricing.html" class="active" aria-current="page" data-i18n="nav.pricing">Paket</a>
+        <a href="index.html#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="contact.html" data-i18n="nav.contact">Hubungi Kami</a>
+        <div class="mobile-lang-row">
+            <span data-i18n="nav.langLabel">Bahasa</span>
+            <div class="lang-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria="nav.langAria">
+                <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+                <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+            </div>
+        </div>
+        <a href="login.html" data-i18n="nav.login">Masuk</a>
+        <a href="#plans" class="mobile-cta" data-i18n="nav.cta">Mulai →</a>
     </nav>
 
 </header>
@@ -78,21 +91,21 @@
 
     <div class="pricing-hero-inner">
 
-        <p class="section-label">Simple & Flexible Pricing</p>
+        <p class="section-label" data-i18n-html="price.label">Harga Sederhana &amp; Fleksibel</p>
 
-        <h1>
-            The Right Space<br>
-            <span>for Everyone.</span>
+        <h1 data-i18n-html="dp.heroTitle">
+            Ruang yang Tepat<br>
+            <span>untuk Semua Orang.</span>
         </h1>
 
-        <p class="section-description">
-            Start for free and upgrade whenever your digital world
-            needs more space. Compare every plan in detail below.
+        <p class="section-description" data-i18n="dp.heroDesc">
+            Mulai secara gratis dan tingkatkan kapan saja saat dunia digitalmu
+            membutuhkan lebih banyak ruang. Bandingkan setiap paket secara lengkap di bawah ini.
         </p>
 
         <div class="pricing-hero-buttons">
-            <a href="#plans" class="btn">Choose a Plan →</a>
-            <a href="#compare" class="btn btn-outline">Compare Plans</a>
+            <a href="#plans" class="btn" data-i18n="dp.heroBtnChoose">Pilih Paket →</a>
+            <a href="#compare" class="btn btn-outline" data-i18n="dp.heroBtnCompare">Bandingkan Paket</a>
         </div>
 
     </div>
@@ -100,124 +113,163 @@
 </section>
 
 
-<!-- =========================
-     PLANS
-========================= -->
+<section class="pricing" id="pricing">
 
-<section class="pricing pricing-page" id="plans">
+    <div class="section-heading">
+
+        <p class="section-label" data-i18n-html="price.label">Harga Sederhana &amp; Fleksibel</p>
+
+        <h2 class="section-title" data-i18n="price.title">
+            Ruang yang Tepat untuk Semua Orang.
+        </h2>
+
+        <p class="section-description" data-i18n="price.desc">
+            Mulai secara gratis dan tingkatkan kapan saja saat dunia digitalmu
+            membutuhkan lebih banyak ruang.
+        </p>
+
+    </div>
+
 
     <div class="pricing-grid">
 
 
-        <!-- STANDARD -->
+        <!-- BASIC!!!! -->
 
         <div class="price-card">
 
             <h3 class="plan-name">Basic</h3>
 
-            <p class="plan-description">
-                Everything you need to get started.
+            <p class="plan-description" data-i18n="price.basicDesc">
+                Semua yang kamu butuhkan untuk memulai.
             </p>
 
-            <div class="price">Free</div>
+            <div class="price" data-i18n="price.free">Gratis</div>
 
-            <p class="price-annual">Free forever</p>
+            <p class="price-annual" data-i18n="price.freeForever">Gratis selamanya</p>
 
-            <a href="#signup" class="btn btn-outline">
-                Choose Basic 
+            <a href="#signup" class="btn btn-outline" data-i18n="price.basicBtnHome">
+                Mulai Gratis
             </a>
 
             <hr class="plan-divider">
 
-            <p class="includes">What's included:</p>
+            <p class="includes" data-i18n="price.inc">Yang termasuk:</p>
 
             <ul class="plan-features">
-                <li><span class="check">✓</span> 1 TB Cloud Storage</li>
-                <li><span class="check">✓</span> Up to 3 Members</li>
-                <li><span class="check">✓</span> AI Organizer</li>
-                <li><span class="check">✓</span> 50 File Conversions / Day</li>
-                <li><span class="check">✓</span> Unlimited File Sharing by Username</li>
-                <li><span class="check">✓</span> Access To All The Basic File Customization Features</li>
+                <li data-i18n-html="pf.1tb"><span class="check">✓</span> Penyimpanan Cloud 1,5 TB</li>
+                <li data-i18n-html="pf.m3"><span class="check">✓</span> Hingga 3 Anggota</li>
+                <li data-i18n-html="pf.ai"><span class="check">✓</span> Pengatur AI</li>
+                <li data-i18n-html="pf.conv50"><span class="check">✓</span> 50 Konversi File / Hari</li>
+                <li data-i18n-html="pf.share"><span class="check">✓</span> Berbagi File Tanpa Batas via Nama Pengguna</li>
+                <li data-i18n-html="pf.custBasic"><span class="check">✓</span> Akses ke Semua Fitur Kustomisasi File Dasar</li>
             </ul>
 
         </div>
 
 
-        <!-- PRO -->
+        <!-- PROOO -->
 
         <div class="price-card popular">
 
-            <div class="popular-tag">MOST POPULAR</div>
+            <div class="popular-tag" data-i18n="price.popular">PALING POPULER</div>
 
             <h3 class="plan-name">Pro</h3>
 
-            <p class="plan-description">
-                More space and tools for productivity.
+            <p class="plan-description" data-i18n="price.proDesc">
+                Ruang dan alat lebih lengkap untuk produktivitas.
             </p>
 
             <div class="price">
-                Rp27.000<span> / month</span>
+                <span class="price-amount" data-i18n="price.proAmount">Rp27.000</span><span data-i18n="price.perMonth"> / bulan</span>
             </div>
 
-            <p class="price-annual">
-                Or Rp270.000 / year <span class="price-save">Save Rp54.000</span>
+            <p class="price-annual" data-i18n-html="price.proYear">
+                Atau Rp270.000 / tahun <span class="price-save">Hemat Rp54.000</span>
             </p>
-            <a href="#signup" class="btn">
-                Choose Pro →
+
+            <a href="#signup" class="btn" data-i18n="price.proBtn">
+                Pilih Pro →
             </a>
 
             <hr class="plan-divider">
 
-            <p class="includes">Everything in Standard, plus:</p>
+            <p class="includes" data-i18n="price.incCap">Yang Termasuk:</p>
+
             <ul class="plan-features">
-                <li><span class="check">✓</span> 2 TB Cloud Storage</li>
-                <li><span class="check">✓</span> Up to 5 Members</li>
-                <li><span class="check">✓</span> AI Organizer</li>
-                <li><span class="check">✓</span> 150 File Conversions / day</li>
-                <li><span class="check">✓</span> 3D File Preview</li>
-                <li><span class="check">✓</span> Unlimited File Sharing by Username</li>
-                <li><span class="check">✓</span> Customization Workspace</li>
-                <li><span class="check">✓</span> Full Access To The File Customizable Features</li>
+                <li data-i18n-html="pf.2tb"><span class="check">✓</span> Penyimpanan Cloud 7 TB</li>
+                <li data-i18n-html="pf.m5"><span class="check">✓</span> Hingga 5 Anggota</li>
+                <li data-i18n-html="pf.ai"><span class="check">✓</span> Pengatur AI</li>
+                <li data-i18n-html="pf.conv150"><span class="check">✓</span> 150 Konversi File / hari</li>
+                <li data-i18n-html="pf.3d"><span class="check">✓</span> Pratinjau File 3D</li>
+                <li data-i18n-html="pf.share"><span class="check">✓</span> Berbagi File Tanpa Batas via Nama Pengguna</li>
+                <li data-i18n-html="pf.ws"><span class="check">✓</span> Kustomisasi Ruang Kerja</li>
+                <li data-i18n-html="pf.custFull"><span class="check">✓</span> Akses Penuh ke Fitur Kustomisasi File</li>
             </ul>
 
         </div>
 
 
-        <!-- FAMILY -->
+        <!-- Custom -->
 
         <div class="price-card">
 
-            <h3 class="plan-name">Family</h3>
+            <h3 class="plan-name">Custom</h3>
 
-            <p class="plan-description">
-                One space for your whole family or group.
+            <p class="plan-description" data-i18n="price.famDescHome">
+                Satu ruang yang bisa kamu atur sesuai keinginanmu.
             </p>
 
             <div class="price">
-                Rp69.000<span> / month</span>
+                <span class="price-amount" data-i18n="price.CusAmount">Rp69.000</span><span data-i18n="price.perMonth"> / bulan</span>
             </div>
 
-            <p class="price-annual">
-                Or Rp690.000 / year <span class="price-save">Save Rp138.000</span>
+            <p class="price-annual" data-i18n-html="price.famYear">
+                Atau Rp690.000 / tahun <span class="price-save">Hemat Rp138.000</span>
             </p>
 
-            <a href="#signup" class="btn btn-outline">
-                Choose Family
+            <a href="#signup" class="btn btn-outline" data-i18n="price.famBtn">
+                Pilih Custom
             </a>
 
             <hr class="plan-divider">
 
-            <p class="includes">Everything you need, plus:</p>
+            <p class="includes" data-i18n="price.incCap">Yang Termasuk:</p>
+
+            <!-- SLIDER: atas = jumlah anggota, bawah = kapasitas TB -->
+            <div class="plan-sliders">
+
+                <div class="slider-group">
+                    <div class="slider-head">
+                        <label class="slider-label" for="memberSlider" data-i18n="slider.members">Anggota</label>
+                        <span class="slider-value" id="memberValue">10 orang</span>
+                    </div>
+                    <input type="range" class="plan-slider" id="memberSlider"
+                           min="10" max="20" step="1" value="10"
+                           data-unit="orang" data-unit-en="members" data-unit-en-one="member" data-output="memberValue">
+                    <div class="slider-scale"><span>10</span><span>20</span></div>
+                </div>
+
+                <div class="slider-group">
+                    <div class="slider-head">
+                        <label class="slider-label" for="storageSlider" data-i18n="slider.storage">Penyimpanan Cloud</label>
+                        <span class="slider-value" id="storageValue">50 TB</span>
+                    </div>
+                    <input type="range" class="plan-slider" id="storageSlider"
+                           min="10" max="50" step="5" value="50"
+                           data-unit="TB" data-output="storageValue">
+                    <div class="slider-scale"><span>10 TB</span><span>50 TB</span></div>
+                </div>
+
+            </div>
 
             <ul class="plan-features">
-                <li><span class="check">✓</span> 4 TB Cloud Storage</li>
-                <li><span class="check">✓</span> Up to 10 Members</li>
-                <li><span class="check">✓</span> AI Organizer</li>
-                <li><span class="check">✓</span> Unlimited File Conversion</li>
-                <li><span class="check">✓</span> 3D File Preview</li>
-                <li><span class="check">✓</span> Unlimited File Sharing by Username</li>
-                <li><span class="check">✓</span> Customization Workspace</li>
-                <li><span class="check">✓</span> Full Access To The File Customizable Features</li>
+                <li data-i18n-html="pf.ai"><span class="check">✓</span> Pengatur AI</li>
+                <li data-i18n-html="pf.convUnl"><span class="check">✓</span> Konversi File Tanpa Batas</li>
+                <li data-i18n-html="pf.3d"><span class="check">✓</span> Pratinjau File 3D</li>
+                <li data-i18n-html="pf.share"><span class="check">✓</span> Berbagi File Tanpa Batas via Nama Pengguna</li>
+                <li data-i18n-html="pf.ws"><span class="check">✓</span> Kustomisasi Ruang Kerja</li>
+                <li data-i18n-html="pf.custFull"><span class="check">✓</span> Akses Penuh ke Fitur Kustomisasi File</li>
             </ul>
 
         </div>
@@ -235,15 +287,15 @@
 
     <div class="section-heading">
 
-        <p class="section-label">Compare Plans</p>
+        <p class="section-label" data-i18n="dp.cmpLabel">Bandingkan Paket</p>
 
-        <h2 class="section-title">
-            See What's in Every Plan.
+        <h2 class="section-title" data-i18n="dp.cmpTitle">
+            Lihat Isi dari Setiap Paket.
         </h2>
 
-        <p class="section-description">
-            A side-by-side look at storage, members, and tools,
-            so you can pick the plan that fits.
+        <p class="section-description" data-i18n="dp.cmpDesc">
+            Perbandingan langsung penyimpanan, jumlah anggota, dan fitur,
+            sehingga kamu dapat memilih paket yang paling sesuai.
         </p>
 
     </div>
@@ -254,69 +306,71 @@
 
             <thead>
                 <tr>
-                    <th scope="col"><span class="sr-only">Feature</span></th>
-                    <th scope="col">Standard</th>
+                    <th scope="col"><span class="sr-only" data-i18n="dp.thFeature">Fitur</span></th>
+                    <th scope="col">Basic</th>
                     <th scope="col" class="popular">Pro</th>
-                    <th scope="col">Family</th>
+                    <th scope="col">Custom</th>
                 </tr>
             </thead>
 
             <tbody>
 
                 <tr>
-                    <th scope="row">Price</th>
-                    <td class="value">Free</td>
-                    <td class="value popular">Rp27.000 / month</td>
-                    <td class="value">Rp69.000 / month</td>
+                    <th scope="row" data-i18n="dp.rowPrice">Harga</th>
+                    <td class="value" data-i18n="price.free">Gratis</td>
+                    <td class="value popular" data-i18n="df.plans.proVal">Rp27.000 / bulan</td>
+                    <td class="value" data-i18n="df.plans.famVal">Rp69.000 / bulan</td>
                 </tr>
 
                 <tr>
-                    <th scope="row">Cloud storage</th>
-                    <td class="value">1 TB</td>
-                    <td class="value popular">2 TB</td>
-                    <td class="value">4 TB</td>
+                    <th scope="row" data-i18n="dp.rowStorage">Penyimpanan cloud</th>
+                    <td class="value" data-i18n="df.storage.bVal">1,5 TB</td>
+                    <td class="value popular">7 TB</td>
+                    <td class="value" data-i18n-html="dp.storagePrice">Rp9.000 / TB<br>
+                        Hingga 40 TB Tambahan</td>
                 </tr>
 
                 <tr>
-                    <th scope="row">Members</th>
-                    <td class="value">Up to 3</td>
-                    <td class="value popular">Up to 5</td>
-                    <td class="value">Up to 10</td>
+                    <th scope="row" data-i18n="dp.rowMembers">Anggota</th>
+                    <td class="value" data-i18n="dp.m3">Hingga 3</td>
+                    <td class="value popular" data-i18n="dp.m5">Hingga 5</td>
+                    <td class="value" data-i18n-html="dp.memberPrice">Rp5.000 / Anggota<br>
+                        Hingga 10 Anggota Tambahan</td>
                 </tr>
 
                 <tr>
-                    <th scope="row">AI Organizer</th>
-                    <td><span class="yes" aria-label="Included">✓</span></td>
-                    <td class="popular"><span class="yes" aria-label="Included">✓</span></td>
-                    <td><span class="yes" aria-label="Included">✓</span></td>
+                    <th scope="row" data-i18n="feat.ai.title">Pengatur AI</th>
+                    <td><span class="yes" aria-label="Termasuk" data-i18n-aria="dp.incAria">✓</span></td>
+                    <td class="popular"><span class="yes" aria-label="Termasuk" data-i18n-aria="dp.incAria">✓</span></td>
+                    <td><span class="yes" aria-label="Termasuk" data-i18n-aria="dp.incAria">✓</span></td>
                 </tr>
 
                 <tr>
-                    <th scope="row">File conversions</th>
-                    <td class="value">50 / day</td>
-                    <td class="value popular">150 / day</td>
-                    <td class="value">Unlimited</td>
+                    <th scope="row" data-i18n="dp.rowConv">Konversi file</th>
+                    <td class="value" data-i18n="dp.d50">50 / hari</td>
+                    <td class="value popular" data-i18n="dp.d150">150 / hari</td>
+                    <td class="value" data-i18n="dp.unlimited">Tanpa batas</td>
                 </tr>
 
                 <tr>
-                    <th scope="row">File sharing by username</th>
-                    <td class="value">Unlimited</td>
-                    <td class="value popular">Unlimited</td>
-                    <td class="value">Unlimited</td>
+                    <th scope="row" data-i18n="dp.rowShare">Berbagi file via nama pengguna</th>
+                    <td class="value" data-i18n="dp.unlimited">Tanpa batas</td>
+                    <td class="value popular" data-i18n="dp.unlimited">Tanpa batas</td>
+                    <td class="value" data-i18n="dp.unlimited">Tanpa batas</td>
                 </tr>
 
                 <tr>
-                    <th scope="row">Customizable workspace</th>
-                    <td><span class="no" aria-label="Not included">—</span></td>
-                    <td class="popular"><span class="yes" aria-label="Included">✓</span></td>
-                    <td><span class="yes" aria-label="Included">✓</span></td>
+                    <th scope="row" data-i18n="dp.rowWs">Ruang kerja dapat dikustomisasi</th>
+                    <td><span class="no" aria-label="Tidak termasuk" data-i18n-aria="dp.notIncAria">—</span></td>
+                    <td class="popular"><span class="yes" aria-label="Termasuk" data-i18n-aria="dp.incAria">✓</span></td>
+                    <td><span class="yes" aria-label="Termasuk" data-i18n-aria="dp.incAria">✓</span></td>
                 </tr>
 
                 <tr>
-                    <th scope="row">3D file preview</th>
-                    <td><span class="no" aria-label="Not included">—</span></td>
-                    <td class="popular"><span class="yes" aria-label="Included">✓</span></td>
-                    <td><span class="yes" aria-label="Included">✓</span></td>
+                    <th scope="row" data-i18n="dp.row3d">Pratinjau file 3D</th>
+                    <td><span class="no" aria-label="Tidak termasuk" data-i18n-aria="dp.notIncAria">—</span></td>
+                    <td class="popular"><span class="yes" aria-label="Termasuk" data-i18n-aria="dp.incAria">✓</span></td>
+                    <td><span class="yes" aria-label="Termasuk" data-i18n-aria="dp.incAria">✓</span></td>
                 </tr>
 
             </tbody>
@@ -325,7 +379,7 @@
 
     </div>
 
-    <p class="compare-note">*Family billing period to be confirmed.</p>
+    <p class="compare-note" data-i18n="dp.note">*Periode penagihan paket Custom akan dikonfirmasi lebih lanjut.</p>
 
 </section>
 
@@ -338,10 +392,10 @@
 
     <div class="section-heading">
 
-        <p class="section-label">Pricing Questions</p>
+        <p class="section-label" data-i18n="dp.faqLabel">Pertanyaan seputar Harga</p>
 
-        <h2 class="section-title">
-            Good to Know Before You Choose.
+        <h2 class="section-title" data-i18n="dp.faqTitle">
+            Hal yang Perlu Diketahui Sebelum Memilih.
         </h2>
 
     </div>
@@ -350,16 +404,16 @@
 
         <div class="faq-item">
 
-            <button class="faq-question">
-                Is Maxbyte free to use?
+            <button class="faq-question" data-i18n-html="faq.q2">
+                Apakah Maxbyte gratis digunakan?
                 <span>+</span>
             </button>
 
             <div class="faq-answer">
                 <div class="faq-answer-inner">
-                    <p>
-                        Yes! Maxbyte offers a free Standard plan with 1 TB of
-                        cloud storage and essential productivity features.
+                    <p data-i18n="faq.a2">
+                        Ya, Maxbyte menawarkan paket Basic gratis dengan penyimpanan
+                        cloud 1,5 TB dan fitur produktivitas utama.
                     </p>
                 </div>
             </div>
@@ -368,16 +422,16 @@
 
         <div class="faq-item">
 
-            <button class="faq-question">
-                Can I upgrade my subscription?
+            <button class="faq-question" data-i18n-html="faq.q5">
+                Bisakah saya meningkatkan langganan saya?
                 <span>+</span>
             </button>
 
             <div class="faq-answer">
                 <div class="faq-answer-inner">
-                    <p>
-                        You can choose a subscription plan that matches
-                        your storage requirements and collaboration needs.
+                    <p data-i18n="faq.a5">
+                        Kamu dapat memilih paket langganan yang sesuai dengan
+                        kebutuhan penyimpanan dan kolaborasi kamu.
                     </p>
                 </div>
             </div>
@@ -386,17 +440,17 @@
 
         <div class="faq-item">
 
-            <button class="faq-question">
-                How much do I save with yearly billing on Pro?
+            <button class="faq-question" data-i18n-html="dp.faqQ3">
+                Berapa banyak yang saya hemat dengan pembayaran tahunan di paket Pro?
                 <span>+</span>
             </button>
 
             <div class="faq-answer">
                 <div class="faq-answer-inner">
-                    <p>
-                        Pro is Rp27.000 per month, or Rp270.000 per year. 
-                        Paying yearly saves you Rp54.000 compared with twelve monthly payments, 
-                        the same as two months free.
+                    <p data-i18n="dp.faqA3">
+                        Paket Pro seharga Rp27.000 per bulan, atau Rp270.000 per tahun. 
+                        Membayar tahunan menghemat Rp54.000 dibandingkan pembayaran bulanan selama dua belas bulan, 
+                        setara dengan gratis dua bulan.
                     </p>
                 </div>
             </div>
@@ -405,16 +459,18 @@
 
         <div class="faq-item">
 
-            <button class="faq-question">
-                How is the Family plan billed?
+            <button class="faq-question" data-i18n-html="dp.faqQ4">
+                Bagaimana skema penagihan paket Custom?
                 <span>+</span>
             </button>
 
             <div class="faq-answer">
                 <div class="faq-answer-inner">
-                    <p>
-                        Family is Rp69.000 per month, or Rp690.000 per year. Paying yearly saves you Rp138.000, 
-                        also the same as two months free.
+                    <p data-i18n="dp.faqA4">
+                        Paket Custom seharga Rp69.000 per bulan, atau Rp690.000 per tahun. Membayar tahunan menghemat Rp138.000, setara dengan gratis dua bulan, 
+                        untuk harga Rp69.000, kamu sudah mendapatkan 10 anggota dan penyimpanan sebesar 10 TB. Kamu juga bisa menambahkan jumlah anggota 
+                        dan penyimpanan dengan mengkustomisasi jumlah anggota dan penyimpanan. Untuk biaya penambahan anggota adalah Rp5.000 / anggota dengan maksimal 10 anggota tambahan dan
+                        biaya penambahan penyimpanan adalah Rp9.000 / TB dengan maksimal tambahan 40 TB .
                     </p>
                 </div>
             </div>
@@ -436,20 +492,20 @@
 
         <div class="ai-banner-content">
 
-            <h2>
-                Start Free,<br>
-                Upgrade Anytime.
+            <h2 data-i18n-html="dp.ctaTitle">
+                Mulai Gratis,<br>
+                Tingkatkan Kapan Saja.
             </h2>
 
-            <p>
-                Start with 1 TB of storage and upgrade whenever
-                your digital world needs more space.
+            <p data-i18n="dp.ctaDesc">
+                Mulai dengan penyimpanan 1,5 TB dan tingkatkan kapan saja
+                saat dunia digitalmu membutuhkan lebih banyak ruang.
             </p>
 
         </div>
 
-        <a href="#signup" class="btn">
-            Get Started Free →
+        <a href="#signup" class="btn" data-i18n="home.heroBtnStart">
+            Mulai Gratis →
         </a>
 
     </div>
@@ -471,43 +527,43 @@
                 <img src="final_logo_2.png" class="footer-logo" alt="Maxbyte">
             </a>
 
-            <p class="footer-description">
-                Your digital world, organized.
-                Store, manage, and share your files with a smarter
-                cloud storage experience.
+            <p class="footer-description" data-i18n="footer.descHome">
+                Dunia digitalmu, tertata rapi.
+                Simpan, kelola, dan bagikan file kamu dengan pengalaman
+                penyimpanan cloud yang lebih cerdas.
             </p>
 
         </div>
 
         <div class="footer-column">
 
-            <h4>Explore</h4>
+            <h4 data-i18n="footer.explore">Jelajahi</h4>
 
-            <a href="index.html#home">Home</a>
-            <a href="detail_about.html">About Us</a>
-            <a href="detail_features.html">Features</a>
-            <a href="detail_pricing.html">Pricing</a>
-
-        </div>
-
-        <div class="footer-column">
-
-            <h4>Resources</h4>
-
-            <a href="index.html#faq">FAQ</a>
-            <a href="detail_features.html#ai">AI Organizer</a>
-            <a href="detail_features.html#collaboration">File Sharing</a>
-            <a href="detail_features.html#storage">Cloud Storage</a>
+            <a href="index.html#home" data-i18n="nav.home">Beranda</a>
+            <a href="detail_about.html" data-i18n="nav.about">Tentang Kami</a>
+            <a href="detail_features.html" data-i18n="nav.features">Fitur</a>
+            <a href="detail_pricing.html" data-i18n="nav.pricing">Paket</a>
 
         </div>
 
         <div class="footer-column">
 
-            <h4>Account</h4>
+            <h4 data-i18n="footer.resources">Sumber Daya</h4>
 
-            <a href="#login">Log in</a>
-            <a href="#signup">Get Started</a>
-            <a href="#plans">Subscription</a>
+            <a href="index.html#faq" data-i18n="nav.faq">FAQ</a>
+            <a href="detail_features.html#ai" data-i18n="footer.ai">Pengatur AI</a>
+            <a href="detail_features.html#collaboration" data-i18n="footer.sharing">Berbagi File</a>
+            <a href="detail_features.html#storage" data-i18n="footer.cloud">Penyimpanan Cloud</a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h4 data-i18n="footer.account">Akun</h4>
+
+            <a href="#login" data-i18n="nav.login">Masuk</a>
+            <a href="#signup" data-i18n="footer.signup">Mulai</a>
+            <a href="#plans" data-i18n="footer.sub">Langganan</a>
 
         </div>
 
@@ -515,9 +571,9 @@
 
     <div class="footer-bottom">
 
-        <p>© 2026 Maxbyte. All rights reserved.</p>
+        <p data-i18n="footer.copy">© 2026 Maxbyte. Hak cipta dilindungi.</p>
 
-        <p>Built to simplify your digital world.</p>
+        <p data-i18n="footer.tagHome">Dibangun untuk menyederhanakan dunia digitalmu.</p>
 
     </div>
 
@@ -526,6 +582,7 @@
 
 <!-- JavaScript -->
 <script src="detail_pricing.js"></script>
+<script src="i18n.js"></script>
 
 </body>
 </html>

@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Demo Get Started | Maxbyte</title>
+    <title data-i18n-title="title.getstarted">Demo Mulai | Maxbyte</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,6 +16,7 @@
     <!-- CSS: homepage.css dulu, lalu auth.css -->
     <link rel="stylesheet" href="homepage.css">
     <link rel="stylesheet" href="auth.css">
+    <script src="i18n.js" defer></script>
 </head>
 
 <body>
@@ -28,25 +29,25 @@
 
     <aside class="auth-aside">
 
-        <a href="index.html#home" class="auth-logo" aria-label="Maxbyte, back to home">
+        <a href="index.html#home" class="auth-logo" aria-label="Maxbyte, kembali ke beranda" data-i18n-aria="auth.logoAria">
             <img src="final_logo_2.png" alt="Maxbyte">
         </a>
 
         <div class="auth-aside-body">
 
-            <h2>Your Files.<br>Your Space.<br>Your Maxbyte.</h2>
+            <h2 data-i18n-html="gs.asideTitle">File Kamu.<br>Ruang Kamu.<br>Maxbyte Kamu.</h2>
 
-            <p class="auth-aside-text">Simplify the way you store, organize, and share your digital world.</p>
+            <p class="auth-aside-text" data-i18n="gs.asideText">Sederhanakan cara kamu menyimpan, menata, dan membagikan dunia digitalmu.</p>
 
             <ul class="auth-perks">
-                <li><span class="tick">✓</span> 1 TB of free cloud storage</li>
-                <li><span class="tick">✓</span> AI Organizer included</li>
-                <li><span class="tick">✓</span> Share files by username</li>
+                <li data-i18n-html="auth.perk1"><span class="tick">✓</span> Penyimpanan cloud gratis 1,5 TB</li>
+                <li data-i18n-html="auth.perk2"><span class="tick">✓</span> Sudah termasuk Pengatur AI</li>
+                <li data-i18n-html="auth.perk3"><span class="tick">✓</span> Berbagi file via nama pengguna</li>
             </ul>
 
         </div>
 
-        <p class="auth-aside-foot">© 2026 Maxbyte. Student project, Universitas Bunda Mulia.</p>
+        <p class="auth-aside-foot" data-i18n="auth.foot">© 2026 Maxbyte. Proyek mahasiswa, Universitas Bunda Mulia.</p>
 
     </aside>
 
@@ -57,54 +58,54 @@
 
     <section class="auth-main">
 
-        <a href="index.html#home" class="auth-back">← Back to home</a>
+        <a href="index.html#home" class="auth-back" data-i18n="auth.back">← Kembali ke beranda</a>
 
         <div class="auth-card">
 
-            <h1>Create your account</h1>
+            <h1 data-i18n="gs.title">Buat akun kamu</h1>
 
-            <p class="auth-sub">Start with 1 TB of free storage. No complicated workflow.</p>
+            <p class="auth-sub" data-i18n="gs.sub">Mulai dengan penyimpanan gratis 1,5 TB. Tanpa alur kerja yang rumit.</p>
 
             <form class="auth-form" data-auth="signup" novalidate onsubmit="return false;">
 
                 <div class="field">
-                    <label for="name">Full name</label>
+                    <label for="name" data-i18n="ct.nameLabel">Nama lengkap</label>
                     <input type="text" id="name"
-                           autocomplete="off" placeholder="Your Fullname">
+                           autocomplete="off" placeholder="Nama Lengkap Kamu" data-i18n-placeholder="gs.namePh">
                 </div>
 
                 <div class="field">
-                    <label for="username">Username</label>
+                    <label for="username" data-i18n="gs.userLabel">Nama pengguna</label>
                     <input type="text" id="username"
-                           autocomplete="off" placeholder="Your Username">
+                           autocomplete="off" placeholder="Nama Pengguna Kamu" data-i18n-placeholder="gs.userPh">
                 </div>
 
                 <div class="field">
-                    <label for="email">Email address</label>
+                    <label for="email" data-i18n="gs.emailLabel">Alamat email</label>
                     <input type="text" id="email"
-                           autocomplete="off" placeholder="Your Email">
+                           autocomplete="off" placeholder="Email Kamu" data-i18n-placeholder="gs.emailPh">
                 </div>
 
                 <div class="field">
-                    <label for="password">Password</label>
+                    <label for="password" data-i18n="login.pwLabel">Kata sandi</label>
                     <div class="input-wrap">
                         <input type="text" id="password"
-                               autocomplete="off" placeholder="Your Password"
+                               autocomplete="off" placeholder="Kata Sandi Kamu" data-i18n-placeholder="login.pwPh"
                                style="-webkit-text-security: disc;">
                     </div>
                     <div class="strength" data-level="0">
                         <div class="strength-bars" aria-hidden="true">
                             <span></span><span></span><span></span><span></span>
                         </div>
-                        <p class="strength-text">Use at least 8 characters</p>
+                        <p class="strength-text" data-i18n="gs.pwHint">Gunakan minimal 8 karakter</p>
                     </div>
                 </div>
 
                 <div class="field">
-                    <label for="confirm">Confirm password</label>
+                    <label for="confirm" data-i18n="gs.confirmLabel">Konfirmasi kata sandi</label>
                     <div class="input-wrap">
                         <input type="text" id="confirm"
-                               autocomplete="off" placeholder="Confirm Your Password"
+                               autocomplete="off" placeholder="Konfirmasi Kata Sandi Kamu" data-i18n-placeholder="gs.confirmPh"
                                style="-webkit-text-security: disc;">
                     </div>
                 </div>
@@ -112,16 +113,16 @@
                 <div class="field">
                     <label class="check-row" for="terms">
                         <input type="checkbox" id="terms">
-                        <span>I agree to the <a href="#terms">Terms of Service</a>
-                        and <a href="#privacy">Privacy Policy</a>.</span>
+                        <span data-i18n-html="gs.terms">Saya menyetujui <a href="#terms">Ketentuan Layanan</a>
+                        dan <a href="#privacy">Kebijakan Privasi</a>.</span>
                     </label>
                 </div>
 
-                <button type="button" class="btn auth-submit">Create account (demo) →</button>
+                <button type="button" class="btn auth-submit" data-i18n="gs.submit">Buat akun (demo) →</button>
 
             </form>
 
-            <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+            <p class="auth-switch" data-i18n-html="gs.switch">Sudah punya akun? <a href="login.html">Masuk</a></p>
 
         </div>
 

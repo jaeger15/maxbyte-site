@@ -39,6 +39,39 @@
     });
 })();
 
+/* =========================
+   SLIDER KARTU CUSTOM
+   (satuan ikut bahasa aktif ID / EN)
+========================= */
+
+document.querySelectorAll('.plan-slider').forEach(function (slider) {
+    var output = document.getElementById(slider.dataset.output);
+
+    function unitFor(val) {
+        if (document.documentElement.lang === 'en') {
+            if (val === 1 && slider.dataset.unitEnOne) return slider.dataset.unitEnOne;
+            return slider.dataset.unitEn || slider.dataset.unit;
+        }
+        return slider.dataset.unit;
+    }
+
+    function update() {
+        var min = Number(slider.min);
+        var max = Number(slider.max);
+        var val = Number(slider.value);
+        var text = val + ' ' + unitFor(val);
+
+        // warna biru mengisi track sampai posisi tombol
+        slider.style.setProperty('--fill', ((val - min) / (max - min)) * 100 + '%');
+        if (output) output.textContent = text;
+        slider.setAttribute('aria-valuetext', text);
+    }
+
+    slider.addEventListener('input', update);
+    // dipanggil i18n.js setiap kali pengguna ganti bahasa
+    document.addEventListener('maxbyte:langchange', update);
+    update();
+});
 
 /* =========================
    FAQ ACCORDION

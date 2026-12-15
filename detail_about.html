@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>About Us | Maxbyte</title>
+    <title data-i18n-title="title.about">Tentang Kami | Maxbyte</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,6 +17,7 @@
     <link rel="stylesheet" href="homepage.css">
     <link rel="stylesheet" href="detail_about.css">
     <script src="detail_about.js" defer></script>
+    <script src="i18n.js" defer></script>
 </head>
 <body>
 
@@ -32,21 +33,26 @@
     </a>
 
     <nav class="nav-links">
-        <a href="index.html#home">Home</a>
-        <a href="about.html" class="active" aria-current="page">About Us</a>
-        <a href="detail_features.html">Features</a>
-        <a href="detail_pricing.html">Pricing</a>
-        <a href="index.html#faq">FAQ</a>
-        <a href="contact.html">Contact Us</a>
+        <a href="index.html#home" data-i18n="nav.home">Beranda</a>
+        <a href="about.html" class="active" aria-current="page" data-i18n="nav.about">Tentang Kami</a>
+        <a href="detail_features.html" data-i18n="nav.features">Fitur</a>
+        <a href="detail_pricing.html" data-i18n="nav.pricing">Paket</a>
+        <a href="index.html#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="contact.html" data-i18n="nav.contact">Hubungi Kami</a>
     </nav>
 
     <div class="nav-actions">
-        <a href="login.html" class="login">Log In</a>
-        <a href="getstarted.html" class="nav-cta">Get Started →</a>
+        <div class="lang-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria="nav.langAria">
+            <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="login.html" class="login" data-i18n="nav.login">Masuk</a>
+        <a href="getstarted.html" class="nav-cta" data-i18n="nav.cta">Mulai →</a>
     </div>
 
     <button class="menu-toggle" id="menuToggle"
-            aria-label="Open navigation"
+            aria-label="Buka navigasi"
+            data-i18n-aria="nav.menuAria"
             aria-expanded="false">
 
         <svg viewBox="0 0 24 24" fill="none"
@@ -58,13 +64,21 @@
     </button>
 
     <nav class="mobile-nav" id="mobileNav">
-        <a href="index.html#home">Home</a>
-        <a href="detail_about.html" class="active" aria-current="page">About Us</a>
-        <a href="detail_features.html">Features</a>
-        <a href="detail_pricing.html">Pricing</a>
-        <a href="index.html#faq">FAQ</a>
-        <a href="login.html">Log in</a>
-        <a href="index.html#pricing" class="mobile-cta">Get Started →</a>
+        <a href="index.html#home" data-i18n="nav.home">Beranda</a>
+        <a href="detail_about.html" class="active" aria-current="page" data-i18n="nav.about">Tentang Kami</a>
+        <a href="detail_features.html" data-i18n="nav.features">Fitur</a>
+        <a href="detail_pricing.html" data-i18n="nav.pricing">Paket</a>
+        <a href="index.html#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="contact.html" data-i18n="nav.contact">Hubungi Kami</a>
+        <div class="mobile-lang-row">
+            <span data-i18n="nav.langLabel">Bahasa</span>
+            <div class="lang-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria="nav.langAria">
+                <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+                <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+            </div>
+        </div>
+        <a href="login.html" data-i18n="nav.login">Masuk</a>
+        <a href="index.html#pricing" class="mobile-cta" data-i18n="nav.cta">Mulai →</a>
     </nav>
 
 </header>
@@ -84,21 +98,21 @@
 
         <div class="about-card" tabindex="0">
 
-            <p class="section-label">Who We Are</p>
+            <p class="section-label" data-i18n="about.whoLabel">Siapa Kami</p>
 
-            <h1 class="section-title">
-                A Smarter Space for Every Creative Mind.
+            <h1 class="section-title" data-i18n="about.heroTitle">
+                Ruang Lebih Cerdas untuk Setiap Pikiran Kreatif.
             </h1>
 
-            <p class="about-card-text">
-                Founded in 2026 by five Informatics students at Bunda Mulia University, Maxbyte was created
-                to redefine how people store and manage their digital assets.
+            <p class="about-card-text" data-i18n="about.heroText1">
+                Didirikan pada tahun 2026 oleh lima mahasiswa Informatika di Universitas Bunda Mulia, Maxbyte diciptakan
+                untuk mendefinisikan ulang cara orang menyimpan dan mengelola aset digital mereka.
             </p>
 
-            <p class="about-card-text">
-                Built for designers, freelancers, and students, we believe cloud storage should be
-                practical, flexible, and affordable for creative workers. More than just a place to keep
-                files, Maxbyte is designed to become part of your everyday workflow.
+            <p class="about-card-text" data-i18n="about.heroText2">
+                Dibangun untuk desainer, pekerja lepas, dan mahasiswa, kami percaya penyimpanan cloud haruslah
+                praktis, fleksibel, dan terjangkau bagi para pekerja kreatif. Lebih dari sekadar tempat menyimpan
+                file, Maxbyte dirancang untuk menjadi bagian dari alur kerja harian kamu.
             </p>
 
         </div>
@@ -116,11 +130,11 @@
 
     <div class="section-heading">
 
-        <p class="section-label">Vision &amp; Mission</p>
+        <p class="section-label" data-i18n-html="about.vmLabel">Visi &amp; Misi</p>
 
-        <h2 class="section-title">
-            Where We're Going,<br>
-            and How We Get There.
+        <h2 class="section-title" data-i18n-html="about.vmTitle">
+            Ke Mana Kami Melangkah,<br>
+            dan Bagaimana Kami Mencapainya.
         </h2>
 
     </div>
@@ -139,10 +153,10 @@
                 </svg>
             </div>
 
-            <p class="vm-label">Our Vision</p>
+            <p class="vm-label" data-i18n="about.visionLabel">Visi Kami</p>
 
-            <p class="vm-statement">
-                To redefine the way you store and manage your digital assets.
+            <p class="vm-statement" data-i18n="about.visionText">
+                Mendefinisikan ulang cara kamu menyimpan dan mengelola aset digitalmu.
             </p>
 
         </article>
@@ -160,20 +174,20 @@
                 </svg>
             </div>
 
-            <p class="vm-label">Our Mission</p>
+            <p class="vm-label" data-i18n="about.missionLabel">Misi Kami</p>
 
             <ol class="vm-list">
                 <li>
                     <span class="vm-num">1</span>
-                    <p>Provide cloud storage that is practical, flexible, and affordable, with plans from free to paid.</p>
+                    <p data-i18n="about.mission1">Menyediakan penyimpanan cloud yang praktis, fleksibel, dan terjangkau, dengan pilihan paket gratis hingga berbayar.</p>
                 </li>
                 <li>
                     <span class="vm-num">2</span>
-                    <p>Be more than a place to keep files, and become part of your everyday workflow.</p>
+                    <p data-i18n="about.mission2">Menjadi lebih dari sekadar tempat menyimpan file, dan menjadi bagian dari alur kerja harian kamu.</p>
                 </li>
                 <li>
                     <span class="vm-num">3</span>
-                    <p>Help you work faster, keep files better organized, and collaborate efficiently.</p>
+                    <p data-i18n="about.mission3">Membantu kamu bekerja lebih cepat, menata file lebih rapi, dan berkolaborasi secara efisien.</p>
                 </li>
             </ol>
 
@@ -192,15 +206,15 @@
 
     <div class="section-heading">
 
-        <p class="section-label">Meet the Team</p>
+        <p class="section-label" data-i18n="about.teamLabel">Kenali Tim Kami</p>
 
-        <h2 class="section-title">
-            The People Behind Maxbyte.
+        <h2 class="section-title" data-i18n="about.teamTitle">
+            Orang-Orang di Balik Maxbyte.
         </h2>
 
-        <p class="section-description">
-            Five UBM Informatics students building a smarter way to store,
-            organize, and share digital files.
+        <p class="section-description" data-i18n="about.teamDesc">
+            Lima mahasiswa Informatika UBM yang membangun cara lebih cerdas untuk menyimpan,
+            menata, dan membagikan file digital.
         </p>
 
     </div>
@@ -212,14 +226,14 @@
         <article class="member">
 
             <div class="member-photo">
-                <img src="joey.jpeg" alt="Photo of Member Name 1" onerror="this.remove()">
+                <img src="joey.jpeg" alt="Foto Andreanus Joe Reynald" data-i18n-alt="about.alt1" onerror="this.remove()">
             </div>
 
             <div class="member-body">
                 <h3 class="member-name">Andreanus Joe Reynald</h3>
-                <p class="member-role">Product Lead</p>
-                <p class="member-desc">
-                    Shapes the product vision and keeps every feature focused on what users need.
+                <p class="member-role" data-i18n="about.role1">Product Lead</p>
+                <p class="member-desc" data-i18n="about.desc1">
+                    Membentuk visi produk dan memastikan setiap fitur berfokus pada kebutuhan pengguna.
                 </p>
             </div>
 
@@ -231,14 +245,14 @@
         <article class="member">
 
             <div class="member-photo">
-                <img src="stevan.jpeg" alt="Photo of Member Name 2" onerror="this.remove()">
+                <img src="stevan.jpeg" alt="Foto Stevan Wiyandi" data-i18n-alt="about.alt2" onerror="this.remove()">
             </div>
 
             <div class="member-body">
                 <h3 class="member-name">Stevan Wiyandi</h3>
-                <p class="member-role">Frontend Lead</p>
-                <p class="member-desc">
-                    Builds the servers and security that keep your files safe and always available.
+                <p class="member-role" data-i18n="about.role2">Backend Programming</p>
+                <p class="member-desc" data-i18n="about.desc2">
+                    Membangun server dan sistem keamanan yang menjaga file kamu tetap aman dan selalu tersedia.
                 </p>
             </div>
 
@@ -250,14 +264,14 @@
         <article class="member">
 
             <div class="member-photo">
-                <img src="steven.jpeg" alt="Photo of Member Name 3" onerror="this.remove()">
+                <img src="steven.jpeg" alt="Foto Steven Wiyandi" data-i18n-alt="about.alt3" onerror="this.remove()">
             </div>
 
             <div class="member-body">
                 <h3 class="member-name">Steven Wiyandi</h3>
-                <p class="member-role">Backend Lead</p>
-                <p class="member-desc">
-                    Turns designs into fast, smooth features you can use every day.
+                <p class="member-role" data-i18n="about.role3">Frontend Programming</p>
+                <p class="member-desc" data-i18n="about.desc3">
+                    Mengubah desain menjadi fitur yang cepat dan mulus untuk kamu gunakan setiap hari.
                 </p>
             </div>
 
@@ -269,14 +283,14 @@
         <article class="member">
 
             <div class="member-photo">
-                <img src="dustin.jpeg" alt="Photo of Member Name 4" onerror="this.remove()">
+                <img src="dustin.jpeg" alt="Foto Dustin Darmawan Isya Widjaja" data-i18n-alt="about.alt4" onerror="this.remove()">
             </div>
 
             <div class="member-body">
                 <h3 class="member-name">Dustin Darmawan Isya Widjaja</h3>
-                <p class="member-role">Design Lead</p>
-                <p class="member-desc">
-                    Designs a clean, simple experience that makes storage feel effortless.
+                <p class="member-role" data-i18n="about.role4">Desain Lead</p>
+                <p class="member-desc" data-i18n="about.desc4">
+                    Merancang pengalaman yang bersih dan sederhana agar penyimpanan terasa mudah digunakan.
                 </p>
             </div>
 
@@ -288,14 +302,14 @@
         <article class="member">
 
             <div class="member-photo">
-                <img src="danta.jpeg" alt="Photo of Member Name 5" onerror="this.remove()">
+                <img src="danta.jpeg" alt="Foto Dantacitto Jonatan" data-i18n-alt="about.alt5" onerror="this.remove()">
             </div>
 
             <div class="member-body">
                 <h3 class="member-name">Dantacitto Jonatan</h3>
-                <p class="member-role">Marketing Lead</p>
-                <p class="member-desc">
-                    Tells the Maxbyte story and brings the product closer to its users.
+                <p class="member-role" data-i18n="about.role5">Sales Lead</p>
+                <p class="member-desc" data-i18n="about.desc5">
+                    Menyampaikan kisah Maxbyte dan mendekatkan produk ini kepada para penggunanya.
                 </p>
             </div>
 
@@ -320,43 +334,43 @@
                 <img src="final_logo_2.png" class="footer-logo" alt="Maxbyte">
             </a>
 
-            <p class="footer-description">
-                Your digital world, organized.
-                Store, manage, and share your files with a smarter
-                cloud storage experience.
+            <p class="footer-description" data-i18n="footer.descHome">
+                Dunia digitalmu, tertata rapi.
+                Simpan, kelola, dan bagikan file kamu dengan pengalaman
+                penyimpanan cloud yang lebih cerdas.
             </p>
 
         </div>
 
         <div class="footer-column">
 
-            <h4>Explore</h4>
+            <h4 data-i18n="footer.explore">Jelajahi</h4>
 
-            <a href="index.html#home">Home</a>
-            <a href="about.html">About Us</a>
-            <a href="index.html#features">Features</a>
-            <a href="index.html#pricing">Pricing</a>
-
-        </div>
-
-        <div class="footer-column">
-
-            <h4>Resources</h4>
-
-            <a href="index.html#faq">FAQ</a>
-            <a href="index.html#features">AI Organizer</a>
-            <a href="index.html#features">File Sharing</a>
-            <a href="index.html#features">Cloud Storage</a>
+            <a href="index.html#home" data-i18n="nav.home">Beranda</a>
+            <a href="about.html" data-i18n="nav.about">Tentang Kami</a>
+            <a href="index.html#features" data-i18n="nav.features">Fitur</a>
+            <a href="index.html#pricing" data-i18n="nav.pricing">Paket</a>
 
         </div>
 
         <div class="footer-column">
 
-            <h4>Account</h4>
+            <h4 data-i18n="footer.resources">Sumber Daya</h4>
 
-            <a href="#login">Log in</a>
-            <a href="#signup">Get Started</a>
-            <a href="index.html#pricing">Subscription</a>
+            <a href="index.html#faq" data-i18n="nav.faq">FAQ</a>
+            <a href="index.html#features" data-i18n="footer.ai">Pengatur AI</a>
+            <a href="index.html#features" data-i18n="footer.sharing">Berbagi File</a>
+            <a href="index.html#features" data-i18n="footer.cloud">Penyimpanan Cloud</a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h4 data-i18n="footer.account">Akun</h4>
+
+            <a href="#login" data-i18n="nav.login">Masuk</a>
+            <a href="#signup" data-i18n="footer.signup">Mulai</a>
+            <a href="index.html#pricing" data-i18n="footer.sub">Langganan</a>
 
         </div>
 
@@ -364,9 +378,9 @@
 
     <div class="footer-bottom">
 
-        <p>© 2026 Maxbyte. All rights reserved.</p>
+        <p data-i18n="footer.copy">© 2026 Maxbyte. Hak cipta dilindungi.</p>
 
-        <p>Built to simplify your digital world.</p>
+        <p data-i18n="footer.tagHome">Dibangun untuk menyederhanakan dunia digitalmu.</p>
 
     </div>
 

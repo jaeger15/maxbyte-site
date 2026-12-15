@@ -81,6 +81,103 @@
     font-weight: 800;
 }
 
+.price .price-amount {
+    font-size: inherit;
+    font-weight: inherit;
+    color: inherit;
+    letter-spacing: inherit;
+}
+
+/* ===== SLIDER KARTU CUSTOM (tambahkan di bawah CSS pricing / homepage.css) ===== */
+
+.plan-sliders {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin-bottom: 22px;
+}
+
+.slider-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 10px;
+}
+
+.slider-label {
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--text);
+}
+
+.slider-value {
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--blue);
+}
+
+.plan-slider {
+    --fill: 50%;
+    -webkit-appearance: none;
+    appearance: none;
+    display: block;
+    width: 100%;
+    height: 10px;
+    border-radius: 999px;
+    outline: none;
+    cursor: pointer;
+    background: linear-gradient(to right, var(--blue) var(--fill), #9AA8B4 var(--fill));
+}
+
+/* Tombol geser (Chrome, Edge, Safari) */
+.plan-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--blue);
+    border: none;
+    box-shadow: 0 2px 8px rgba(0, 106, 214, .35);
+    transition: transform .15s ease;
+}
+
+.plan-slider:hover::-webkit-slider-thumb,
+.plan-slider:active::-webkit-slider-thumb {
+    transform: scale(1.1);
+}
+
+/* Tombol geser (Firefox) */
+.plan-slider::-moz-range-track {
+    height: 10px;
+    border-radius: 999px;
+    background: transparent;
+}
+
+.plan-slider::-moz-range-thumb {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--blue);
+    border: none;
+    box-shadow: 0 2px 8px rgba(0, 106, 214, .35);
+}
+
+.plan-slider:focus-visible {
+    outline: 3px solid rgba(0, 106, 214, .3);
+    outline-offset: 6px;
+}
+
+.slider-scale {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 8px;
+    font-size: 13px;
+    color: #647887;
+}
+
+
+
 /* =========================
    COMPARE TABLE
 ========================= */

@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Maxbyte</title>
+    <title data-i18n-title="title.home">Maxbyte</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,6 +18,7 @@
 
     <!-- JavaScript -->
     <script src="homepage.js" defer></script>
+    <script src="i18n.js" defer></script>
 </head>
 
 <body>
@@ -34,21 +35,26 @@
         </a>
 
     <nav class="nav-links">
-        <a href="#home">Home</a>
-        <a href="detail_about.html">About Us</a>
-        <a href="detail_features.html">Features</a>
-        <a href="detail_pricing.html">Pricing</a>
-        <a href="#faq">FAQ</a>
-        <a href="contact.html">Contact Us</a>
+        <a href="#home" data-i18n="nav.home">Beranda</a>
+        <a href="detail_about.html" data-i18n="nav.about">Tentang Kami</a>
+        <a href="detail_features.html" data-i18n="nav.features">Fitur</a>
+        <a href="detail_pricing.html" data-i18n="nav.pricing">Paket</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="contact.html" data-i18n="nav.contact">Hubungi Kami</a>
     </nav>
 
     <div class="nav-actions">
-        <a href="login.html" class="login">Log In</a>
-        <a href="getstarted.html" class="nav-cta">Get Started →</a>
+        <div class="lang-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria="nav.langAria">
+            <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="login.html" class="login" data-i18n="nav.login">Masuk</a>
+        <a href="getstarted.html" class="nav-cta" data-i18n="nav.cta">Mulai →</a>
     </div>
 
     <button class="menu-toggle" id="menuToggle"
-            aria-label="Open navigation"
+            aria-label="Buka navigasi"
+            data-i18n-aria="nav.menuAria"
             aria-expanded="false">
 
         <svg viewBox="0 0 24 24" fill="none"
@@ -60,13 +66,21 @@
     </button>
 
     <nav class="mobile-nav" id="mobileNav">
-        <a href="index.html">Home</a>
-        <a href="detail_about.html">About Us</a>
-        <a href="detail_features.html">Features</a>
-        <a href="detail_pricing.html">Pricing</a>
-        <a href="#faq">FAQ</a>
-        <a href="login.html">Log in</a>
-        <a href="getstarted.html" class="mobile-cta">Get Started →</a>
+        <a href="index.html" data-i18n="nav.home">Beranda</a>
+        <a href="detail_about.html" data-i18n="nav.about">Tentang Kami</a>
+        <a href="detail_features.html" data-i18n="nav.features">Fitur</a>
+        <a href="detail_pricing.html" data-i18n="nav.pricing">Paket</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="contact.html" data-i18n="nav.contact">Hubungi Kami</a>
+        <div class="mobile-lang-row">
+            <span data-i18n="nav.langLabel">Bahasa</span>
+            <div class="lang-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria="nav.langAria">
+                <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+                <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+            </div>
+        </div>
+        <a href="login.html" data-i18n="nav.login">Masuk</a>
+        <a href="getstarted.html" class="mobile-cta" data-i18n="nav.cta">Mulai →</a>
     </nav>
 
 </header>
@@ -80,35 +94,35 @@
 
     <div class="hero-content">
 
-        <div class="hero-badge">
+        <div class="hero-badge" data-i18n-html="home.badge">
             <span class="badge-dot"></span>
-            CLOUD STORAGE FOR CREATIVES
+            PENYIMPANAN CLOUD UNTUK KREATIF
         </div>
 
-        <h1>
-            Save, send and<br>
-            manage your files on
+        <h1 data-i18n-html="home.heroTitle">
+            Simpan, Kirim dan<br>
+            Kelola File Kamu Di
             <span>Maxbyte</span>
         </h1>
 
-        <p class="hero-description">
-            Maxbyte can offer you efficiency and practicality in working for free and affordable 
-            packages for those of you who need digital storage space that supports creative activities.
+        <p class="hero-description" data-i18n="home.heroDesc">
+            Maxbyte dapat menawarkan kamu efisiensi dan kepraktisan dalam bekerja secara gratis maupun dengan paket terjangkau 
+            bagi yang membutuhkan penyimpanan digital.
 
         </p>
 
         <div class="hero-buttons">
-            <a href="getstarted.html" class="btn">
-                Get Started Free →
+            <a href="getstarted.html" class="btn" data-i18n="home.heroBtnStart">
+                Mulai Secara Gratis →
             </a>
 
-            <a href="#features" class="btn btn-outline">
-                Explore Features
+            <a href="#features" class="btn btn-outline" data-i18n="home.heroBtnFeat">
+                Jelajahi Fitur
             </a>
         </div>
 
-        <p class="hero-note">
-            Start from 1TB for free, without complex workflow.
+        <p class="hero-note" data-i18n="home.heroNote">
+            Mulai dari 1,5 TB secara gratis tanpa alur kerja yang kompleks.
         </p>
 
     </div>
@@ -143,7 +157,7 @@
                             <rect x="14" y="14" width="7" height="7" rx="1"/>
                             <rect x="3" y="14" width="7" height="7" rx="1"/>
                         </svg>
-                        Overview
+                        <span data-i18n="dash.overview">Ringkasan</span>
                     </div>
 
                     <div class="side-item">
@@ -151,7 +165,7 @@
                              stroke="currentColor" stroke-width="2">
                             <path d="M3 7h7l2 2h9v10H3z"/>
                         </svg>
-                        My Files
+                        <span data-i18n="dash.myFiles">File Saya</span>
                     </div>
 
                     <div class="side-item">
@@ -161,7 +175,7 @@
                             <circle cx="17" cy="9" r="2"/>
                             <path d="M3 20c0-4 2-6 6-6s6 2 6 6m0-5c4-1 7 1 7 5"/>
                         </svg>
-                        Shared
+                        <span data-i18n="dash.shared">Dibagikan</span>
                     </div>
 
                     <div class="side-item">
@@ -169,7 +183,7 @@
                              stroke="currentColor" stroke-width="2">
                             <path d="M12 3v12m-5-5 5 5 5-5M4 19h16"/>
                         </svg>
-                        Convert
+                        <span data-i18n="dash.convert">Konversi</span>
                     </div>
 
                     <div class="side-item">
@@ -180,7 +194,7 @@
                             <path d="m4 14 2 2 3-3"/>
                             <path d="M13 7h7M13 15h7"/>
                         </svg>
-                        Tasks
+                        <span data-i18n="dash.tasks">Tugas</span>
                     </div>
 
                     <div class="side-item">
@@ -191,7 +205,7 @@
                             <path d="M5 8v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8"/>
                             <path d="M10 12h4"/>
                         </svg>
-                        Archive
+                        <span data-i18n="dash.archive">Arsip</span>
                     </div>
 
                 </aside>
@@ -200,18 +214,18 @@
                 <div class="dash-main">
 
                     <div class="dash-heading">
-                        <h3>Overview</h3>
-                        <span>My Workspace</span>
+                        <h3 data-i18n="dash.overview">Ringkasan</h3>
+                        <span data-i18n="dash.workspace">Ruang Kerja Saya</span>
                     </div>
 
 
                     <div class="storage-card">
 
-                        <p>Available Storage</p>
+                        <p data-i18n="dash.avail">Penyimpanan Tersedia</p>
 
                         <h2>
                             380 GB
-                            <small>/ 1 TB</small>
+                            <small data-i18n="dash.totalTb">/ 1,5 TB</small>
                         </h2>
 
                         <div class="progress">
@@ -219,14 +233,14 @@
                         </div>
 
                         <div class="storage-info">
-                            <span>38% Used</span>
-                            <span>620 GB Free</span>
+                            <span data-i18n="dash.used">38% Terpakai</span>
+                            <span data-i18n="dash.free">620 GB Tersisa</span>
                         </div>
 
                     </div>
 
 
-                    <div class="file-heading">Recent Files</div>
+                    <div class="file-heading" data-i18n="dash.recent">File Terbaru</div>
 
 
                     <div class="file">
@@ -235,12 +249,12 @@
                             <div class="file-icon pdf">PDF</div>
 
                             <div>
-                                <div class="file-name">Project_Proposal.pdf</div>
+                                <div class="file-name" data-i18n="dash.file1">Proposal_Proyek.pdf</div>
                                 <div class="file-size">2.4 MB</div>
                             </div>
                         </div>
 
-                        <span class="file-date">Today</span>
+                        <span class="file-date" data-i18n="dash.today">Hari ini</span>
 
                     </div>
 
@@ -251,12 +265,12 @@
                             <div class="file-icon folder">▰</div>
 
                             <div>
-                                <div class="file-name">Design Assets</div>
-                                <div class="file-size">24 Files</div>
+                                <div class="file-name" data-i18n="dash.file2">Aset Desain</div>
+                                <div class="file-size" data-i18n="dash.files24">24 File</div>
                             </div>
                         </div>
 
-                        <span class="file-date">Yesterday</span>
+                        <span class="file-date" data-i18n="dash.yesterday">Kemarin</span>
 
                     </div>
 
@@ -267,12 +281,12 @@
                             <div class="file-icon image">IMG</div>
 
                             <div>
-                                <div class="file-name">Brand_Identity.png</div>
+                                <div class="file-name" data-i18n="dash.file3">Identitas_Brand.png</div>
                                 <div class="file-size">5.8 MB</div>
                             </div>
                         </div>
 
-                        <span class="file-date">2 days ago</span>
+                        <span class="file-date" data-i18n="dash.days2">2 hari lalu</span>
 
                     </div>
 
@@ -290,8 +304,8 @@
             <div class="ai-icon">✦</div>
 
             <div>
-                <strong>AI Organizer</strong>
-                <small>Your files, automatically organized.</small>
+                <strong data-i18n="dash.aiTitle">Pengatur AI</strong>
+                <small data-i18n="dash.aiSub">File kamu tertata secara otomatis.</small>
             </div>
 
         </div>
@@ -311,23 +325,23 @@
 
         <div class="about-home-text">
 
-            <p class="section-label">About Us</p>
+            <p class="section-label" data-i18n="home.aboutLabel">Tentang Kami</p>
 
-            <h2 class="section-title">
-                A Smarter Space for Every
-                <span class="hl">Creative Mind.</span>
+            <h2 class="section-title" data-i18n-html="home.aboutTitle">
+                Ruang Lebih Cerdas untuk Setiap
+                <span class="hl">Pikiran Kreatif.</span>
             </h2>
 
-            <p class="about-home-description">
-                Founded in 2026 by five Informatics students at Bunda Mulia University,
-                Maxbyte was created to redefine how people store and manage their digital assets.
-                Built for designers, freelancers, and students, we believe cloud storage should be
-                practical, flexible, and affordable. More than just a place to keep files,
-                Maxbyte is designed to become part of your everyday workflow.
+            <p class="about-home-description" data-i18n="home.aboutDesc">
+                Didirikan pada tahun 2026 oleh lima mahasiswa Informatika Universitas Bunda Mulia,
+                Maxbyte diciptakan untuk mendefinisikan ulang cara orang menyimpan dan mengelola aset digital mereka.
+                Dibangun untuk desainer, pekerja lepas, dan mahasiswa, kami percaya penyimpanan cloud haruslah
+                praktis, fleksibel, dan terjangkau. Lebih dari sekadar tempat menyimpan file,
+                Maxbyte dirancang untuk menjadi bagian dari alur kerja harian kamu.
             </p>
 
-            <a href="detail_about.html" class="btn about-home-btn">
-                See more →
+            <a href="detail_about.html" class="btn about-home-btn" data-i18n="home.aboutBtn">
+                Selengkapnya →
             </a>
 
         </div>
@@ -356,16 +370,16 @@
 
     <div class="section-heading">
 
-        <p class="section-label">What Makes Us Different</p>
+        <p class="section-label" data-i18n="home.featLabel">Yang Membuat Kami Berbeda</p>
 
-        <h2 class="section-title">
-            Everything You Need For Your Creative Assets,<br>
-            All in One Place.
+        <h2 class="section-title" data-i18n-html="home.featTitle">
+            Semua yang Kamu Butuhkan untuk Aset Kreatifmu,<br>
+            Ada di Satu Tempat.
         </h2>
 
-        <p class="section-description">
-            Powerful tools that help you spend less time managing files
-            and more time getting things done.
+        <p class="section-description" data-i18n="home.featDesc">
+            Alat canggih yang membantu kamu menghemat waktu dalam mengelola file
+            dan lebih fokus menyelesaikan pekerjaan.
         </p>
 
     </div>
@@ -385,10 +399,10 @@
                 </svg>
             </div>
 
-            <h3>Flexible Cloud Storage</h3>
+            <h3 data-i18n="feat.storage.title">Penyimpanan Cloud Fleksibel</h3>
 
-            <p>
-                Start with 1 TB of storage for free. Keep all your creative files in one place.
+            <p data-i18n="feat.storage.short">
+                Mulai dengan penyimpanan 1,5 TB gratis. Simpan semua file kreatifmu di satu tempat.
             </p>
 
         </div>
@@ -404,10 +418,10 @@
                 </svg>
             </div>
 
-            <h3>Send Files by Username</h3>
+            <h3 data-i18n="feat.send.title">Kirim File via Nama Pengguna</h3>
 
-            <p>
-                Send files, images, videos, and audio to other Maxbyte users. No links, no email.
+            <p data-i18n="feat.send.short">
+                Kirim file, gambar, video, dan audio ke pengguna Maxbyte lain. Tanpa tautan, tanpa email.
             </p>
 
         </div>
@@ -423,10 +437,10 @@
                 </svg>
             </div>
 
-            <h3>File Tools</h3>
+            <h3 data-i18n="feat.tools.title">Alat Pengolah File</h3>
 
-            <p>
-                Convert, compress, resize, rotate, and watermark your files without another app.
+            <p data-i18n="feat.tools.short">
+                Konversi, kompres, ubah ukuran, putar, dan beri tanda air pada file tanpa aplikasi tambahan.
             </p>
 
         </div>
@@ -442,10 +456,10 @@
                 </svg>
             </div>
 
-            <h3>AI Organizer</h3>
+            <h3 data-i18n="feat.ai.title">Pengatur AI</h3>
 
-            <p>
-                Tell AI how to organize your files. It also finds and deletes duplicates.
+            <p data-i18n="feat.ai.short">
+                Beri tahu AI cara menata file kamu. Fitur ini juga mendeteksi dan menghapus file duplikat.
             </p>
 
         </div>
@@ -461,10 +475,10 @@
                 </svg>
             </div>
 
-            <h3>Smart Search</h3>
+            <h3 data-i18n="feat.search.title">Pencarian Cerdas</h3>
 
-            <p>
-                Find files fast by file type or by the tags you added.
+            <p data-i18n="feat.search.short">
+                Temukan file dengan cepat berdasarkan jenis file atau tag yang kamu tambahkan.
             </p>
 
         </div>
@@ -480,10 +494,10 @@
                 </svg>
             </div>
 
-            <h3>Safe Downloads</h3>
+            <h3 data-i18n="feat.safe.title">Unduhan Aman</h3>
 
-            <p>
-                Every file is checked for viruses before you download it.
+            <p data-i18n="feat.safe.short">
+                Setiap file diperiksa dari virus sebelum kamu mengunduhnya.
             </p>
 
         </div>
@@ -499,10 +513,10 @@
                 </svg>
             </div>
 
-            <h3>Task Progress</h3>
+            <h3 data-i18n="feat.tasks.title">Progres Tugas</h3>
 
-            <p>
-                Follow your project step by step and keep deadlines under control.
+            <p data-i18n="feat.tasks.short">
+                Pantau proyekmu langkah demi langkah dan jaga tenggat waktu tetap terkendali.
             </p>
 
         </div>
@@ -518,10 +532,10 @@
                 </svg>
             </div>
 
-            <h3>File History</h3>
+            <h3 data-i18n="feat.history.title">Riwayat File</h3>
 
-            <p>
-                See every change to a file and restore an earlier version anytime.
+            <p data-i18n="feat.history.short">
+                Lihat setiap perubahan pada file dan pulihkan versi sebelumnya kapan saja.
             </p>
 
         </div>
@@ -537,10 +551,10 @@
                 </svg>
             </div>
 
-            <h3>Archive</h3>
+            <h3 data-i18n="feat.archive.title">Arsip</h3>
 
-            <p>
-                Keep files you do not need now without deleting them.
+            <p data-i18n="feat.archive.short">
+                Simpan file yang belum dibutuhkan saat ini tanpa harus menghapusnya.
             </p>
 
         </div>
@@ -556,10 +570,10 @@
                 </svg>
             </div>
 
-            <h3>Recycle Bin</h3>
+            <h3 data-i18n="feat.recycle.title">Tempat Sampah</h3>
 
-            <p>
-                Deleted something by mistake? Get it back from the recycle bin.
+            <p data-i18n="feat.recycle.short">
+                Tidak sengaja menghapus sesuatu? Kembalikan file tersebut dari tempat sampah.
             </p>
 
         </div>
@@ -575,10 +589,10 @@
                 </svg>
             </div>
 
-            <h3>Share Workspace by Link</h3>
+            <h3 data-i18n="feat.share.title">Bagikan Ruang Kerja via Tautan</h3>
 
-            <p>
-                Invite people with a link so they can view or edit your files.
+            <p data-i18n="feat.share.short">
+                Undang orang lain dengan tautan agar mereka dapat melihat atau mengedit file kamu.
             </p>
 
         </div>
@@ -594,10 +608,10 @@
                 </svg>
             </div>
 
-            <h3>Customizable Background</h3>
+            <h3 data-i18n="feat.bg.title">Latar Belakang Kustom</h3>
 
-            <p>
-                Make your workspace look the way you like.
+            <p data-i18n="feat.bg.short">
+                Sesuaikan tampilan ruang kerjamu dengan gaya yang kamu sukai.
             </p>
 
         </div>
@@ -613,10 +627,10 @@
                 </svg>
             </div>
 
-            <h3>Free &amp; Affordable Plans</h3>
+            <h3 data-i18n-html="feat.plans.title">Paket Gratis &amp; Terjangkau</h3>
 
-            <p>
-                Start for free, then upgrade to a plan that is friendly to your wallet.
+            <p data-i18n="feat.plans.short">
+                Mulai secara gratis, lalu tingkatkan ke paket yang ramah di kantongmu.
             </p>
 
         </div>
@@ -626,8 +640,8 @@
     </div>
 
     <div class="features-more">
-       <a href="detail_features.html" class="btn btn-outline see-more">
-           See features details →
+       <a href="detail_features.html" class="btn btn-outline see-more" data-i18n="home.featMore">
+           Lihat detail fitur →
        </a>
    </div>
 
@@ -636,20 +650,19 @@
 <!-- =========================
      PRICING
 ========================= -->
-
 <section class="pricing" id="pricing">
 
     <div class="section-heading">
 
-        <p class="section-label">Simple & Flexible Pricing</p>
+        <p class="section-label" data-i18n-html="price.label">Harga Sederhana &amp; Fleksibel</p>
 
-        <h2 class="section-title">
-            The Right Space for Everyone.
+        <h2 class="section-title" data-i18n="price.title">
+            Ruang yang Tepat untuk Semua Orang.
         </h2>
 
-        <p class="section-description">
-            Start for free and upgrade whenever your digital world
-            needs more space.
+        <p class="section-description" data-i18n="price.desc">
+            Mulai secara gratis dan tingkatkan kapan saja saat dunia digitalmu
+            membutuhkan lebih banyak ruang.
         </p>
 
     </div>
@@ -664,29 +677,29 @@
 
             <h3 class="plan-name">Basic</h3>
 
-            <p class="plan-description">
-                Everything you need to get started.
+            <p class="plan-description" data-i18n="price.basicDesc">
+                Semua yang kamu butuhkan untuk memulai.
             </p>
 
-            <div class="price">Free</div>
+            <div class="price" data-i18n="price.free">Gratis</div>
 
-            <p class="price-annual">Free forever</p>
+            <p class="price-annual" data-i18n="price.freeForever">Gratis selamanya</p>
 
-            <a href="#signup" class="btn btn-outline">
-                Get Started Free
+            <a href="#signup" class="btn btn-outline" data-i18n="price.basicBtnHome">
+                Mulai Gratis
             </a>
 
             <hr class="plan-divider">
 
-            <p class="includes">What's included:</p>
+            <p class="includes" data-i18n="price.inc">Yang termasuk:</p>
 
             <ul class="plan-features">
-                <li><span class="check">✓</span> 1 TB Cloud Storage</li>
-                <li><span class="check">✓</span> Up to 3 Members</li>
-                <li><span class="check">✓</span> AI Organizer</li>
-                <li><span class="check">✓</span> 50 File Conversions / Day</li>
-                <li><span class="check">✓</span> Unlimited File Sharing by Username</li>
-                <li><span class="check">✓</span> Access To All The Basic File Customization Features</li>
+                <li data-i18n-html="pf.1tb"><span class="check">✓</span> Penyimpanan Cloud 1,5 TB</li>
+                <li data-i18n-html="pf.m3"><span class="check">✓</span> Hingga 3 Anggota</li>
+                <li data-i18n-html="pf.ai"><span class="check">✓</span> Pengatur AI</li>
+                <li data-i18n-html="pf.conv50"><span class="check">✓</span> 50 Konversi File / Hari</li>
+                <li data-i18n-html="pf.share"><span class="check">✓</span> Berbagi File Tanpa Batas via Nama Pengguna</li>
+                <li data-i18n-html="pf.custBasic"><span class="check">✓</span> Akses ke Semua Fitur Kustomisasi File Dasar</li>
             </ul>
 
         </div>
@@ -696,87 +709,111 @@
 
         <div class="price-card popular">
 
-            <div class="popular-tag">MOST POPULAR</div>
+            <div class="popular-tag" data-i18n="price.popular">PALING POPULER</div>
 
             <h3 class="plan-name">Pro</h3>
 
-            <p class="plan-description">
-                More space and tools for productivity.
+            <p class="plan-description" data-i18n="price.proDesc">
+                Ruang dan alat lebih lengkap untuk produktivitas.
             </p>
 
             <div class="price">
-                Rp27.000<span> / month</span>
+                <span class="price-amount" data-i18n="price.proAmount">Rp27.000</span><span data-i18n="price.perMonth"> / bulan</span>
             </div>
-
-            <p class="price-annual">
-                Or Rp270.000 / year <span class="price-save">Save Rp54.000</span>
+            <p class="price-annual" data-i18n-html="price.proYear">
+                Atau Rp270.000 / tahun <span class="price-save">Hemat Rp54.000</span>
             </p>
 
-            <a href="#signup" class="btn">
-                Choose Pro →
+            <a href="#signup" class="btn" data-i18n="price.proBtn">
+                Pilih Pro →
             </a>
 
             <hr class="plan-divider">
 
-            <p class="includes">What's Included:</p>
+            <p class="includes" data-i18n="price.incCap">Yang Termasuk:</p>
 
             <ul class="plan-features">
-                <li><span class="check">✓</span> 2 TB Cloud Storage</li>
-                <li><span class="check">✓</span> Up to 5 Members</li>
-                <li><span class="check">✓</span> AI Organizer</li>
-                <li><span class="check">✓</span> 150 File Conversions / day</li>
-                <li><span class="check">✓</span> 3D File Preview</li>
-                <li><span class="check">✓</span> Unlimited File Sharing by Username</li>
-                <li><span class="check">✓</span> Customization Workspace</li>
-                <li><span class="check">✓</span> Full Access To The File Customizable Features</li>
+                <li data-i18n-html="pf.2tb"><span class="check">✓</span> Penyimpanan Cloud 7 TB</li>
+                <li data-i18n-html="pf.m5"><span class="check">✓</span> Hingga 5 Anggota</li>
+                <li data-i18n-html="pf.ai"><span class="check">✓</span> Pengatur AI</li>
+                <li data-i18n-html="pf.conv150"><span class="check">✓</span> 150 Konversi File / hari</li>
+                <li data-i18n-html="pf.3d"><span class="check">✓</span> Pratinjau File 3D</li>
+                <li data-i18n-html="pf.share"><span class="check">✓</span> Berbagi File Tanpa Batas via Nama Pengguna</li>
+                <li data-i18n-html="pf.ws"><span class="check">✓</span> Kustomisasi Ruang Kerja</li>
+                <li data-i18n-html="pf.custFull"><span class="check">✓</span> Akses Penuh ke Fitur Kustomisasi File</li>
             </ul>
 
         </div>
 
 
-        <!-- FAMILY -->
+        <!-- Custom -->
 
         <div class="price-card">
 
-            <h3 class="plan-name">Family</h3>
+            <h3 class="plan-name">Custom</h3>
 
-            <p class="plan-description">
-                One space for your whole family.
+            <p class="plan-description" data-i18n="price.famDescHome">
+                Satu ruang yang bisa kamu atur sesuai keinginanmu.
             </p>
 
             <div class="price">
-                Rp69.000<span> / month</span>
+                <span class="price-amount" data-i18n="price.CusAmount">Rp69.000</span><span data-i18n="price.perMonth"> / bulan</span>
             </div>
 
-            <p class="price-annual">
-                Or Rp690.000 / year <span class="price-save">Save Rp138.000</span>
+            <p class="price-annual" data-i18n-html="price.famYear">
+                Atau Rp690.000 / tahun <span class="price-save">Hemat Rp138.000</span>
             </p>
 
-            <a href="#signup" class="btn btn-outline">
-                Choose Family
+            <a href="#signup" class="btn btn-outline" data-i18n="price.famBtn">
+                Pilih Custom
             </a>
 
             <hr class="plan-divider">
 
-            <p class="includes">What's Included:</p>
+            <p class="includes" data-i18n="price.incCap">Yang Termasuk:</p>
+
+            <!-- SLIDER: atas = jumlah anggota, bawah = kapasitas TB -->
+            <div class="plan-sliders">
+
+                <div class="slider-group">
+                    <div class="slider-head">
+                        <label class="slider-label" for="memberSlider" data-i18n="slider.members">Anggota</label>
+                        <span class="slider-value" id="memberValue">10 orang</span>
+                    </div>
+                    <input type="range" class="plan-slider" id="memberSlider"
+                           min="10" max="20" step="1" value="10"
+                           data-unit="orang" data-unit-en="members" data-unit-en-one="member" data-output="memberValue">
+                    <div class="slider-scale"><span>10</span><span>20</span></div>
+                </div>
+
+                <div class="slider-group">
+                    <div class="slider-head">
+                        <label class="slider-label" for="storageSlider" data-i18n="slider.storage">Penyimpanan Cloud</label>
+                        <span class="slider-value" id="storageValue">50 TB</span>
+                    </div>
+                    <input type="range" class="plan-slider" id="storageSlider"
+                           min="10" max="50" step="5" value="50"
+                           data-unit="TB" data-output="storageValue">
+                    <div class="slider-scale"><span>10 TB</span><span>50 TB</span></div>
+                </div>
+
+            </div>
 
             <ul class="plan-features">
-                <li><span class="check">✓</span> 4 TB Cloud Storage</li>
-                <li><span class="check">✓</span> Up to 10 Members</li>
-                <li><span class="check">✓</span> AI Organizer</li>
-                <li><span class="check">✓</span> Unlimited File Conversion</li>
-                <li><span class="check">✓</span> 3D File Preview</li>
-                <li><span class="check">✓</span> Unlimited File Sharing by Username</li>
-                <li><span class="check">✓</span> Customization Workspace</li>
-                <li><span class="check">✓</span> Full Access To The File Customizable Features</li>
+                <li data-i18n-html="pf.ai"><span class="check">✓</span> Pengatur AI</li>
+                <li data-i18n-html="pf.convUnl"><span class="check">✓</span> Konversi File Tanpa Batas</li>
+                <li data-i18n-html="pf.3d"><span class="check">✓</span> Pratinjau File 3D</li>
+                <li data-i18n-html="pf.share"><span class="check">✓</span> Berbagi File Tanpa Batas via Nama Pengguna</li>
+                <li data-i18n-html="pf.ws"><span class="check">✓</span> Kustomisasi Ruang Kerja</li>
+                <li data-i18n-html="pf.custFull"><span class="check">✓</span> Akses Penuh ke Fitur Kustomisasi File</li>
             </ul>
 
         </div>
 
     </div>
     <div class="pricing-more">
-       <a href="detail_pricing.html" class="btn btn-outline see-pricing">
-           See pricing details →
+       <a href="detail_pricing.html" class="btn btn-outline see-pricing" data-i18n="home.priceMore">
+           Lihat detail paket →
        </a>
    </div>
 
@@ -791,10 +828,10 @@
 
     <div class="section-heading">
 
-        <p class="section-label">Got Questions?</p>
+        <p class="section-label" data-i18n="home.faqLabel">Punya Pertanyaan?</p>
 
-        <h2 class="section-title">
-            Frequently Asked Questions.
+        <h2 class="section-title" data-i18n="home.faqTitle">
+            Pertanyaan yang Sering Diajukan.
         </h2>
 
     </div>
@@ -805,18 +842,18 @@
 
         <div class="faq-item">
 
-            <button class="faq-question">
-                What is Maxbyte?
+            <button class="faq-question" data-i18n-html="faq.q1">
+                Apa itu Maxbyte?
                 <span>+</span>
             </button>
 
             <div class="faq-answer">
                 <div class="faq-answer-inner">
-                    <p>
-                        Maxbyte is a cloud storage platform designed specifically for designers, students, freelancers, and creative professionals. 
-                        Users can store and organize various file formats—such as designs, images, videos, audio, and project documents—via a clean, 
-                        modern, and intuitive interface. Beyond storage, users can also send, process, and manage their files all within a single application, 
-                        eliminating the need to switch between different tools.
+                    <p data-i18n="faq.a1">
+                        Maxbyte adalah platform penyimpanan cloud yang dirancang khusus untuk desainer, mahasiswa, pekerja lepas, dan profesional kreatif. 
+                        Pengguna dapat menyimpan dan menata berbagai format file—seperti desain, gambar, video, audio, dan dokumen proyek—melalui antarmuka yang bersih, 
+                        modern, dan intuitif. Selain menyimpan, pengguna juga dapat mengirim, memproses, dan mengelola file dalam satu aplikasi, 
+                        tanpa perlu berpindah-pindah alat lain.
                     </p>
                 </div>
             </div>
@@ -826,16 +863,16 @@
 
         <div class="faq-item">
 
-            <button class="faq-question">
-                Is Maxbyte free to use?
+            <button class="faq-question" data-i18n-html="faq.q2">
+                Apakah Maxbyte gratis digunakan?
                 <span>+</span>
             </button>
 
             <div class="faq-answer">
                 <div class="faq-answer-inner">
-                    <p>
-                        Yes! Maxbyte offers a free Standard plan with 1 TB of
-                        cloud storage and essential productivity features.
+                    <p data-i18n="faq.a2">
+                        Ya, Maxbyte menawarkan paket Basic gratis dengan penyimpanan cloud 1,5 TB
+                        dan berbagai fitur produktivitas utama.
                     </p>
                 </div>
             </div>
@@ -845,16 +882,16 @@
 
         <div class="faq-item">
 
-            <button class="faq-question">
-                What is AI Organizer?
+            <button class="faq-question" data-i18n-html="faq.q3">
+                Apa itu Pengatur AI?
                 <span>+</span>
             </button>
 
             <div class="faq-answer">
                 <div class="faq-answer-inner">
-                    <p>
-                        AI Organizer is an intelligent assistant designed
-                        to help users organize and manage their digital files.
+                    <p data-i18n="faq.a3">
+                        Pengatur AI adalah asisten cerdas yang dirancang
+                        untuk membantu pengguna menata dan mengelola file digital mereka.
                     </p>
                 </div>
             </div>
@@ -864,17 +901,17 @@
 
         <div class="faq-item">
 
-            <button class="faq-question">
-                Can I share files with other people?
+            <button class="faq-question" data-i18n-html="faq.q4">
+                Bisakah saya berbagi file dengan orang lain?
                 <span>+</span>
             </button>
 
             <div class="faq-answer">
                 <div class="faq-answer-inner">
-                    <p>
-                        Yes. Maxbyte supports file sharing through usernames, making it easy to share files and collaborate with other members. 
-                        You can also convert your files into different formats before sharing them. Not only that, recipients can also convert the files they receive into their preferred formats, 
-                        making file management and collaboration even more flexible and convenient.
+                    <p data-i18n="faq.a4">
+                        Ya. Maxbyte mendukung berbagi file melalui nama pengguna, sehingga memudahkan kamu untuk berbagi file dan berkolaborasi dengan anggota lain. 
+                        Kamu juga dapat mengonversi file ke berbagai format sebelum membagikannya. Tidak hanya itu, penerima juga dapat mengonversi file yang mereka terima ke format pilihan mereka, 
+                        membuat pengelolaan file dan kolaborasi menjadi jauh lebih fleksibel dan nyaman.
                     </p>
                 </div>
             </div>
@@ -884,16 +921,16 @@
 
         <div class="faq-item">
 
-            <button class="faq-question">
-                Can I upgrade my subscription?
+            <button class="faq-question" data-i18n-html="faq.q5">
+                Bisakah saya meningkatkan langganan saya?
                 <span>+</span>
             </button>
 
             <div class="faq-answer">
                 <div class="faq-answer-inner">
-                    <p>
-                        You can choose a subscription plan that matches
-                        your storage requirements and collaboration needs.
+                    <p data-i18n="faq.a5">
+                        Kamu dapat memilih paket langganan yang sesuai dengan
+                        kebutuhan penyimpanan dan kolaborasi kamu.
                     </p>
                 </div>
             </div>
@@ -905,11 +942,11 @@
     <div class="faq-more">
 
         <div>
-            <h3>Still have questions?</h3>
-            <p>Can't find what you're looking for? Our team is happy to help.</p>
+            <h3 data-i18n="home.faqMoreTitle">Masih punya pertanyaan?</h3>
+            <p data-i18n="home.faqMoreDesc">Belum menemukan jawaban yang kamu cari? Tim kami siap membantu.</p>
         </div>
 
-        <a href="contact.html" class="btn">Contact Us →</a>
+        <a href="contact.html" class="btn" data-i18n="home.faqMoreBtn">Hubungi Kami →</a>
 
     </div>
 
@@ -931,10 +968,10 @@
                 <img src="final_logo_2.png" class="footer-logo" alt="Maxbyte">
             </a>
 
-            <p class="footer-description">
-                Your digital world, organized.
-                Store, manage, and share your files with a smarter
-                cloud storage experience.
+            <p class="footer-description" data-i18n="footer.descHome">
+                Dunia digitalmu, tertata rapi.
+                Simpan, kelola, dan bagikan file kamu dengan pengalaman
+                penyimpanan cloud yang lebih cerdas.
             </p>
 
         </div>
@@ -942,36 +979,36 @@
 
         <div class="footer-column">
 
-            <h4>Explore</h4>
+            <h4 data-i18n="footer.explore">Jelajahi</h4>
 
-            <a href="#home">Home</a>
-            <a href="#about">About Us</a>
-            <a href="#features">Features</a>
-            <a href="#pricing">Pricing</a>
-
-        </div>
-
-
-        <div class="footer-column">
-
-            <h4>Resources</h4>
-
-            <a href="#faq">FAQ</a>
-            <a href="contact.html">Contact Us</a>
-            <a href="#features">AI Organizer</a>
-            <a href="#features">File Sharing</a>
-            <a href="#features">Cloud Storage</a>
+            <a href="#home" data-i18n="nav.home">Beranda</a>
+            <a href="#about" data-i18n="nav.about">Tentang Kami</a>
+            <a href="#features" data-i18n="nav.features">Fitur</a>
+            <a href="#pricing" data-i18n="nav.pricing">Paket</a>
 
         </div>
 
 
         <div class="footer-column">
 
-            <h4>Account</h4>
+            <h4 data-i18n="footer.resources">Sumber Daya</h4>
 
-            <a href="#login">Log in</a>
-            <a href="#signup">Get Started</a>
-            <a href="#pricing">Subscription</a>
+            <a href="#faq" data-i18n="nav.faq">FAQ</a>
+            <a href="contact.html" data-i18n="nav.contact">Hubungi Kami</a>
+            <a href="#features" data-i18n="footer.ai">Pengatur AI</a>
+            <a href="#features" data-i18n="footer.sharing">Berbagi File</a>
+            <a href="#features" data-i18n="footer.cloud">Penyimpanan Cloud</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4 data-i18n="footer.account">Akun</h4>
+
+            <a href="#login" data-i18n="nav.login">Masuk</a>
+            <a href="#signup" data-i18n="footer.signup">Mulai</a>
+            <a href="#pricing" data-i18n="footer.sub">Langganan</a>
 
         </div>
 
@@ -980,9 +1017,9 @@
 
     <div class="footer-bottom">
 
-        <p>© 2026 Maxbyte. All rights reserved.</p>
+        <p data-i18n="footer.copy">© 2026 Maxbyte. Hak cipta dilindungi.</p>
 
-        <p>Built to simplify your digital world.</p>
+        <p data-i18n="footer.tagHome">Dibangun untuk menyederhanakan dunia digitalmu.</p>
 
     </div>
 

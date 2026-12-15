@@ -38,3 +38,41 @@
         });
     });
 })();
+
+
+/* =========================
+   FORM KONTAK
+========================= */
+
+(function () {
+    var contactForm = document.getElementById('contactForm');
+    var contactSuccess = document.getElementById('contactSuccess');
+    var successName = document.getElementById('successName');
+    var contactAgain = document.getElementById('contactAgain');
+    var nameInput = document.getElementById('cName');
+
+    if (!contactForm || !contactSuccess) return;
+
+    contactForm.addEventListener('submit', function (event) {
+        event.preventDefault();
+
+        var liveSuccessName = document.getElementById('successName');
+        var senderName = nameInput ? nameInput.value.trim() : '';
+        if (liveSuccessName) {
+            var fallbackName = document.documentElement.lang === 'en' ? 'friend' : 'teman';
+            liveSuccessName.textContent = senderName || fallbackName;
+        }
+
+        contactForm.hidden = true;
+        contactSuccess.hidden = false;
+    });
+
+    if (contactAgain) {
+        contactAgain.addEventListener('click', function () {
+            contactForm.reset();
+            contactSuccess.hidden = true;
+            contactForm.hidden = false;
+            if (nameInput) nameInput.focus();
+        });
+    }
+})();
